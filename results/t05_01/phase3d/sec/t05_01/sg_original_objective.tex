@@ -1,0 +1,21 @@
+\begin{table*}[!tp]
+\centering
+\caption{Original selected-epoch training and validation objective values for the six trained models. These losses use their respective training formulations. Entries are means $\pm$ sample SD across seeds 42, 123, and 2026.}
+\label{tab:t0501-sg_original_objective}
+\small
+\setlength{\tabcolsep}{3pt}
+\tfit{%
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Model/task & Loss & Train loss & Val. loss & Selected epoch & Budget \\
+\midrule
+CLIP joint & CE+PM$_{0.5}$ & $2.5932\pm0.1863$ & $2.8990\pm0.0417$ & $66.0\pm12.3$ & $80.0\pm0.0$ \\
+SigLIP joint & CE+Ord$_{0.5}$ & $2.7483\pm0.0850$ & $2.8047\pm0.0665$ & $54.0\pm27.2$ & $80.0\pm0.0$ \\
+CLIP $\alpha_s$ & CE+PM$_{1.0}$ & $1.4152\pm0.0551$ & $1.4804\pm0.0469$ & $48.7\pm17.2$ & $200.0\pm0.0$ \\
+SigLIP $\alpha_s$ & CE+Ord$_{0.1}$ & $1.2872\pm0.0472$ & $1.4180\pm0.2481$ & $15.7\pm6.5$ & $200.0\pm0.0$ \\
+CLIP $Q_0$ & CE+PM$_{1.0}$ & $1.4780\pm0.0256$ & $1.6020\pm0.0780$ & $130.3\pm45.2$ & $200.0\pm0.0$ \\
+SigLIP $Q_0$ & CE+Ord$_{0.1}$ & $1.2925\pm0.0570$ & $1.3750\pm0.1172$ & $123.7\pm81.9$ & $200.0\pm0.0$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

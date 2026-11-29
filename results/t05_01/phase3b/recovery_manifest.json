@@ -1,0 +1,83 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "coverage": {
+    "t04_06_v2_production": {
+      "eligible": 120,
+      "discovered": 120,
+      "groups": 40
+    },
+    "t04_07_loss_pilot": {
+      "eligible": 21,
+      "discovered": 21,
+      "groups": 7
+    },
+    "t04_07_top4_production": {
+      "eligible": 84,
+      "discovered": 84,
+      "groups": 28
+    },
+    "t04_10_single_head": {
+      "eligible": 96,
+      "discovered": 123,
+      "groups": 32
+    }
+  },
+  "eligible": 321,
+  "inventory_rows": 348,
+  "duplicate_seed_groups": 0,
+  "scope": "validation history only; cohort membership and historical reference regression pending",
+  "artifacts": [
+    {
+      "path": "audit/metric_availability.csv",
+      "sha256": "26195bb18facd75c48d3d3669104064a4fa7e1355bc55f01a1fffce599ae104b"
+    },
+    {
+      "path": "audit/run_eligibility.csv",
+      "sha256": "d69f34e2efc541c6ee3d347280c60c2eac6555f30c4d9ba751499005df39d185"
+    },
+    {
+      "path": "historical/epoch_metrics.csv",
+      "sha256": "dec3c074b3160ce5848416c2fd5a6be8f9ae1df316502cd56a38b67e038ae839"
+    },
+    {
+      "path": "historical/per_run_metrics.csv",
+      "sha256": "4f4460cdd4bc792c2842003e010cedea87d344219a025232c7634425722a2898"
+    },
+    {
+      "path": "historical/summary.csv",
+      "sha256": "cfbdea0d5545ad397500139ecc079816ec99abca3ce550b6e1177d41bcb3fd04"
+    },
+    {
+      "path": "historical/t04_06_v2_production/per_run_metrics.csv",
+      "sha256": "e32fdbb7dec152f56e4b5058d383de5d4c87e299bdad57f750b819a887896dd3"
+    },
+    {
+      "path": "historical/t04_06_v2_production/summary.csv",
+      "sha256": "31abcd342dd5be8e2c023829f0b97056fbac9b85f8b60ba5af2d20d2ebbc791d"
+    },
+    {
+      "path": "historical/t04_07_loss_pilot/per_run_metrics.csv",
+      "sha256": "88f12793eea64710b656d4d0656bc98c7e8f92110a89f548e33466ce3f2d5fdd"
+    },
+    {
+      "path": "historical/t04_07_loss_pilot/summary.csv",
+      "sha256": "5a8227df4e1778695da37182404875e305e75b4b61127cec6de141e4477d7946"
+    },
+    {
+      "path": "historical/t04_07_top4_production/per_run_metrics.csv",
+      "sha256": "1a920c755fea0fb5c85a45a7116500f01a12ed43b9523b3a5ba97eb6dfbbf889"
+    },
+    {
+      "path": "historical/t04_07_top4_production/summary.csv",
+      "sha256": "2e876b8a32f449022db226c1184b96efaf9b32944740d7142059d8af9fd532bf"
+    },
+    {
+      "path": "historical/t04_10_single_head/per_run_metrics.csv",
+      "sha256": "76c7f6979282047a18d17270703f083d4071f79f4ea863ee82d7675918fceb88"
+    },
+    {
+      "path": "historical/t04_10_single_head/summary.csv",
+      "sha256": "a3b22e0ac50272bb615839cf0f7970e03df816f11bd7297fb10cdf2361f10ec1"
+    }
+  ]
+}

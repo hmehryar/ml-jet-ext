@@ -1,0 +1,21 @@
+\begin{table*}[!tp]
+\centering
+\caption{Joint ranked prediction and ordinal tolerance (\%). Within-$k$ requires both class-index errors to be at most $k$. Entries are means $\pm$ sample SD across seeds 42, 123, and 2026.}
+\label{tab:t0501-sh_joint_tolerance}
+\small
+\setlength{\tabcolsep}{3pt}
+\tfit{%
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+System & Top-1 & Top-2 & Top-3 & Top-5 & Within-1 & Within-2 \\
+\midrule
+CLIP joint & $20.76\pm1.30$ & $33.10\pm1.65$ & $43.45\pm2.84$ & $58.21\pm1.57$ & $66.10\pm3.89$ & $90.74\pm1.98$ \\
+SigLIP joint & $18.40\pm1.16$ & $29.60\pm1.86$ & $39.86\pm2.57$ & $55.71\pm2.98$ & $60.45\pm3.68$ & $88.07\pm2.36$ \\
+CLIP $\alpha_s$ + CLIP $Q_0$ & $19.50\pm1.92$ & $31.81\pm2.67$ & $42.52\pm3.23$ & $58.50\pm3.35$ & $64.43\pm2.97$ & $91.02\pm2.14$ \\
+CLIP $\alpha_s$ + SigLIP $Q_0$ & $18.21\pm1.68$ & $31.10\pm2.63$ & $41.36\pm3.72$ & $56.40\pm4.43$ & $62.02\pm3.63$ & $88.14\pm2.97$ \\
+SigLIP $\alpha_s$ + CLIP $Q_0$ & $17.76\pm3.26$ & $29.69\pm4.80$ & $39.02\pm5.61$ & $54.71\pm6.07$ & $61.40\pm7.73$ & $88.17\pm5.39$ \\
+SigLIP $\alpha_s$ + SigLIP $Q_0$ & $16.57\pm2.76$ & $28.50\pm5.34$ & $38.05\pm5.41$ & $53.71\pm5.91$ & $59.33\pm6.00$ & $85.38\pm5.08$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

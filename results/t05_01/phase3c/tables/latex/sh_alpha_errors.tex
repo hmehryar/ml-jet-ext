@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\caption{Validation mean and sample SD across seeds 42, 123, and 2026. alpha errors; normalized by physical parameter range.}
+\label{tab:t0501-sh-alpha-errors-1}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+system & Step MAE & Step RMSE & Physical MAE & Physical RMSE & Norm. MAE & Norm. RMSE \\
+\midrule
+CLIP joint & 0.8019 $\pm$ 0.0301 & 1.1538 $\pm$ 0.0420 & 0.0401 $\pm$ 0.0015 & 0.0577 $\pm$ 0.0021 & 0.1337 $\pm$ 0.0050 & 0.1923 $\pm$ 0.0070 \\
+SigLIP joint & 0.8483 $\pm$ 0.0159 & 1.2138 $\pm$ 0.0146 & 0.0424 $\pm$ 0.0008 & 0.0607 $\pm$ 0.0007 & 0.1414 $\pm$ 0.0026 & 0.2023 $\pm$ 0.0024 \\
+CLIP $\alpha_s$ + CLIP Q0 & 0.7860 $\pm$ 0.0509 & 1.1450 $\pm$ 0.0605 & 0.0393 $\pm$ 0.0025 & 0.0573 $\pm$ 0.0030 & 0.1310 $\pm$ 0.0085 & 0.1908 $\pm$ 0.0101 \\
+CLIP $\alpha_s$ + SigLIP Q0 & 0.7860 $\pm$ 0.0509 & 1.1450 $\pm$ 0.0605 & 0.0393 $\pm$ 0.0025 & 0.0573 $\pm$ 0.0030 & 0.1310 $\pm$ 0.0085 & 0.1908 $\pm$ 0.0101 \\
+SigLIP $\alpha_s$ + CLIP Q0 & 0.8805 $\pm$ 0.2312 & 1.2616 $\pm$ 0.2899 & 0.0440 $\pm$ 0.0116 & 0.0631 $\pm$ 0.0145 & 0.1467 $\pm$ 0.0385 & 0.2103 $\pm$ 0.0483 \\
+SigLIP $\alpha_s$ + SigLIP Q0 & 0.8805 $\pm$ 0.2312 & 1.2616 $\pm$ 0.2899 & 0.0440 $\pm$ 0.0116 & 0.0631 $\pm$ 0.0145 & 0.1467 $\pm$ 0.0385 & 0.2103 $\pm$ 0.0483 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

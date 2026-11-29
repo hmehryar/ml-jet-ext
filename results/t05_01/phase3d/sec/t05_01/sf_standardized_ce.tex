@@ -1,0 +1,25 @@
+\begin{table*}[!tp]
+\centering
+\caption{Standardized validation cross-entropy (CE) and joint negative log-likelihood (NLL), in nats. Dashes indicate inapplicable quantities. Entries are means $\pm$ sample SD across seeds 42, 123, and 2026.}
+\label{tab:t0501-sf_standardized_ce}
+\small
+\setlength{\tabcolsep}{3pt}
+\tfit{%
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+System & $\alpha_s$ CE & $Q_0$ CE & Joint NLL \\
+\midrule
+CLIP joint & $1.3463\pm0.0168$ & $1.3367\pm0.0239$ & $2.6830\pm0.0294$ \\
+SigLIP joint & $1.3452\pm0.0220$ & $1.3394\pm0.0432$ & $2.6846\pm0.0613$ \\
+CLIP $\alpha_s$ + CLIP $Q_0$ & $1.3116\pm0.0425$ & $1.3397\pm0.0672$ & $2.6512\pm0.1025$ \\
+CLIP $\alpha_s$ + SigLIP $Q_0$ & $1.3116\pm0.0425$ & $1.3600\pm0.1152$ & $2.6716\pm0.1158$ \\
+SigLIP $\alpha_s$ + CLIP $Q_0$ & $1.4081\pm0.2455$ & $1.3397\pm0.0672$ & $2.7477\pm0.2426$ \\
+SigLIP $\alpha_s$ + SigLIP $Q_0$ & $1.4081\pm0.2455$ & $1.3600\pm0.1152$ & $2.7681\pm0.2185$ \\
+CLIP $\alpha_s$ & $1.3116\pm0.0425$ & -- & -- \\
+CLIP $Q_0$ & -- & $1.3397\pm0.0672$ & -- \\
+SigLIP $\alpha_s$ & $1.4081\pm0.2455$ & -- & -- \\
+SigLIP $Q_0$ & -- & $1.3600\pm0.1152$ & -- \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

@@ -1,0 +1,31 @@
+\begin{table*}[!tp]
+\centering
+\caption{Original T04-10 objectives at task-macro-F1-selected checkpoints (200 epochs). Entries are means $\pm$ sample SD across seeds 42, 123, and 2026. CLIP.}
+\label{tab:t0501-se_specialist_loss_objectives-clip}
+\small
+\setlength{\tabcolsep}{3pt}
+\tfit{%
+\begin{tabular}{@{}lllllrrr@{}}
+\toprule
+Encoder & Task & Strategy & Input & Loss & Train loss & Val. loss & Selected epoch \\
+\midrule
+CLIP & $\alpha_s$ & S4 & E3 & CE & $1.2858\pm0.0886$ & $1.3136\pm0.0553$ & $85.7\pm97.5$ \\
+CLIP & $\alpha_s$ & S4 & E3 & PM & $0.2859\pm0.0000$ & $0.2857\pm0.0000$ & $1.0\pm0.0$ \\
+CLIP & $\alpha_s$ & S4 & E3 & CE+Ord$_{0.1}$ & $1.2631\pm0.0632$ & $1.2999\pm0.0549$ & $84.7\pm82.6$ \\
+CLIP & $\alpha_s$ & S4 & E3 & CE+Ord$_{0.5}$ & $1.2914\pm0.0520$ & $1.3389\pm0.0424$ & $62.3\pm28.9$ \\
+CLIP & $\alpha_s$ & S4 & E3 & CE+Ord$_{1.0}$ & $1.3102\pm0.0703$ & $1.3940\pm0.0394$ & $56.3\pm20.6$ \\
+CLIP & $\alpha_s$ & S4 & E3 & CE+PM$_{0.1}$ & $1.2419\pm0.0506$ & $1.3222\pm0.0361$ & $59.3\pm16.5$ \\
+CLIP & $\alpha_s$ & S4 & E3 & CE+PM$_{0.5}$ & $1.3230\pm0.0586$ & $1.3852\pm0.0481$ & $100.7\pm76.4$ \\
+CLIP & $\alpha_s$ & S4 & E3 & CE+PM$_{1.0}$ & $1.4152\pm0.0551$ & $1.4804\pm0.0469$ & $48.7\pm17.2$ \\
+CLIP & $Q_0$ & S4 & E4 & CE & $1.2146\pm0.0351$ & $1.3034\pm0.0195$ & $152.3\pm44.5$ \\
+CLIP & $Q_0$ & S4 & E4 & PM & $0.3002\pm0.0001$ & $0.3000\pm0.0000$ & $1.0\pm0.0$ \\
+CLIP & $Q_0$ & S4 & E4 & CE+Ord$_{0.1}$ & $1.2545\pm0.0440$ & $1.3035\pm0.0608$ & $130.3\pm50.7$ \\
+CLIP & $Q_0$ & S4 & E4 & CE+Ord$_{0.5}$ & $1.2686\pm0.0558$ & $1.3980\pm0.0422$ & $138.3\pm48.3$ \\
+CLIP & $Q_0$ & S4 & E4 & CE+Ord$_{1.0}$ & $1.3293\pm0.0365$ & $1.4637\pm0.0324$ & $150.7\pm57.3$ \\
+CLIP & $Q_0$ & S4 & E4 & CE+PM$_{0.1}$ & $1.2335\pm0.0414$ & $1.3452\pm0.0256$ & $146.0\pm54.8$ \\
+CLIP & $Q_0$ & S4 & E4 & CE+PM$_{0.5}$ & $1.3380\pm0.0731$ & $1.4631\pm0.0606$ & $126.7\pm51.3$ \\
+CLIP & $Q_0$ & S4 & E4 & CE+PM$_{1.0}$ & $1.4780\pm0.0256$ & $1.6020\pm0.0780$ & $130.3\pm45.2$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

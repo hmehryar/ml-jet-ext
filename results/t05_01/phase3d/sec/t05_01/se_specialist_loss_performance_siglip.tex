@@ -1,0 +1,31 @@
+\begin{table*}[!tp]
+\centering
+\caption{Full T04-10 single-head loss comparison: validation accuracy and macro-F1 (\%). The baseline CE trajectories continue from 80 to 200 epochs; the other objectives use fresh 200-epoch runs. Entries are means $\pm$ sample SD across seeds 42, 123, and 2026. SigLIP.}
+\label{tab:t0501-se_specialist_loss_performance-siglip}
+\small
+\setlength{\tabcolsep}{3pt}
+\tfit{%
+\begin{tabular}{@{}lllllrr@{}}
+\toprule
+Encoder & Task & Strategy & Input & Loss & Acc. & Macro-F1 \\
+\midrule
+SigLIP & $\alpha_s$ & S3 & E2 & CE & $36.88\pm6.12$ & $36.32\pm5.91$ \\
+SigLIP & $\alpha_s$ & S3 & E2 & PM & $22.43\pm14.10$ & $14.35\pm18.68$ \\
+SigLIP & $\alpha_s$ & S3 & E2 & CE+Ord$_{0.1}$ & $41.29\pm6.88$ & $40.33\pm6.38$ \\
+SigLIP & $\alpha_s$ & S3 & E2 & CE+Ord$_{0.5}$ & $37.81\pm7.90$ & $37.72\pm7.85$ \\
+SigLIP & $\alpha_s$ & S3 & E2 & CE+Ord$_{1.0}$ & $40.02\pm5.03$ & $39.63\pm4.49$ \\
+SigLIP & $\alpha_s$ & S3 & E2 & CE+PM$_{0.1}$ & $37.29\pm5.78$ & $36.95\pm6.14$ \\
+SigLIP & $\alpha_s$ & S3 & E2 & CE+PM$_{0.5}$ & $37.74\pm5.79$ & $37.85\pm4.91$ \\
+SigLIP & $\alpha_s$ & S3 & E2 & CE+PM$_{1.0}$ & $39.45\pm2.61$ & $40.08\pm2.58$ \\
+SigLIP & $Q_0$ & S4 & E4 & CE & $35.57\pm5.32$ & $34.56\pm5.10$ \\
+SigLIP & $Q_0$ & S4 & E4 & PM & $20.00\pm0.00$ & $6.67\pm0.00$ \\
+SigLIP & $Q_0$ & S4 & E4 & CE+Ord$_{0.1}$ & $39.36\pm4.30$ & $38.50\pm3.96$ \\
+SigLIP & $Q_0$ & S4 & E4 & CE+Ord$_{0.5}$ & $37.48\pm4.71$ & $36.48\pm4.36$ \\
+SigLIP & $Q_0$ & S4 & E4 & CE+Ord$_{1.0}$ & $37.12\pm4.91$ & $35.85\pm4.15$ \\
+SigLIP & $Q_0$ & S4 & E4 & CE+PM$_{0.1}$ & $34.07\pm5.13$ & $32.66\pm4.80$ \\
+SigLIP & $Q_0$ & S4 & E4 & CE+PM$_{0.5}$ & $38.76\pm5.62$ & $38.36\pm5.56$ \\
+SigLIP & $Q_0$ & S4 & E4 & CE+PM$_{1.0}$ & $38.33\pm6.27$ & $37.89\pm6.03$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

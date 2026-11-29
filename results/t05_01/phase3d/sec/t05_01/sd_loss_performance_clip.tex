@@ -1,0 +1,39 @@
+\begin{table*}[!tp]
+\centering
+\caption{Full T04-07 multi-head loss comparison, including the five matched T04-06 CE references. Validation accuracy and macro-F1 (\%). PM denotes expected physical MAE; Ord denotes ordinal CDF loss; subscripts are $\lambda$. Entries are means $\pm$ sample SD across seeds 42, 123, and 2026. CLIP.}
+\label{tab:t0501-sd_loss_performance-clip}
+\small
+\setlength{\tabcolsep}{3pt}
+\tfit{%
+\begin{tabular}{@{}llllrrrrr@{}}
+\toprule
+Encoder & Strategy & Input & Loss & $\alpha_s$ acc. & $\alpha_s$ F1 & $Q_0$ acc. & $Q_0$ F1 & Joint acc. \\
+\midrule
+CLIP & S4 & E2 & CE & $39.05\pm4.58$ & $37.77\pm4.94$ & $36.88\pm6.36$ & $34.97\pm6.80$ & $16.60\pm5.05$ \\
+CLIP & S4 & E2 & PM & $14.29\pm0.00$ & $3.57\pm0.00$ & $20.00\pm0.00$ & $6.67\pm0.00$ & $2.86\pm0.00$ \\
+CLIP & S4 & E2 & CE+Ord$_{0.1}$ & $39.26\pm4.83$ & $38.25\pm5.34$ & $36.81\pm6.48$ & $35.44\pm6.64$ & $16.10\pm4.74$ \\
+CLIP & S4 & E2 & CE+Ord$_{0.5}$ & $38.83\pm4.06$ & $37.55\pm4.26$ & $36.76\pm6.53$ & $34.07\pm7.20$ & $16.19\pm4.60$ \\
+CLIP & S4 & E2 & CE+Ord$_{1.0}$ & $39.07\pm4.07$ & $38.05\pm4.74$ & $36.57\pm6.30$ & $34.36\pm6.99$ & $15.88\pm3.94$ \\
+CLIP & S4 & E2 & CE+PM$_{0.1}$ & $38.55\pm3.83$ & $37.53\pm3.99$ & $36.71\pm6.13$ & $35.02\pm6.42$ & $16.24\pm4.75$ \\
+CLIP & S4 & E2 & CE+PM$_{0.5}$ & $38.64\pm3.75$ & $37.73\pm3.66$ & $36.62\pm6.40$ & $35.30\pm6.57$ & $16.26\pm4.72$ \\
+CLIP & S4 & E2 & CE+PM$_{1.0}$ & $39.60\pm4.50$ & $38.55\pm4.37$ & $36.71\pm6.49$ & $35.82\pm6.58$ & $16.31\pm4.19$ \\
+CLIP & S4 & E3 & CE & $42.60\pm1.21$ & $41.62\pm1.23$ & $40.86\pm3.12$ & $40.07\pm2.92$ & $19.40\pm1.34$ \\
+CLIP & S4 & E3 & PM & $14.29\pm0.00$ & $3.57\pm0.00$ & $20.00\pm0.00$ & $6.67\pm0.00$ & $2.86\pm0.00$ \\
+CLIP & S4 & E3 & CE+Ord$_{0.1}$ & $42.12\pm0.97$ & $41.56\pm1.17$ & $40.40\pm1.97$ & $39.73\pm1.86$ & $19.95\pm1.56$ \\
+CLIP & S4 & E3 & CE+Ord$_{0.5}$ & $42.93\pm1.20$ & $42.14\pm1.35$ & $40.88\pm1.89$ & $39.97\pm1.85$ & $20.29\pm1.75$ \\
+CLIP & S4 & E3 & CE+Ord$_{1.0}$ & $43.43\pm1.37$ & $42.36\pm1.39$ & $41.07\pm2.41$ & $39.62\pm2.34$ & $20.26\pm1.85$ \\
+CLIP & S4 & E3 & CE+PM$_{0.1}$ & $42.31\pm0.77$ & $41.75\pm0.66$ & $41.60\pm2.66$ & $40.47\pm3.31$ & $19.98\pm1.88$ \\
+CLIP & S4 & E3 & CE+PM$_{0.5}$ & $42.52\pm0.52$ & $41.99\pm0.61$ & $40.64\pm2.06$ & $40.20\pm2.62$ & $20.76\pm1.30$ \\
+CLIP & S4 & E3 & CE+PM$_{1.0}$ & $43.40\pm1.58$ & $42.76\pm1.54$ & $42.00\pm2.85$ & $41.78\pm2.78$ & $20.64\pm1.67$ \\
+CLIP & S4 & E4 & CE & $41.79\pm1.43$ & $40.78\pm1.36$ & $42.07\pm1.74$ & $41.67\pm1.48$ & $19.14\pm1.08$ \\
+CLIP & S4 & E4 & PM & $14.29\pm0.00$ & $3.57\pm0.00$ & $20.00\pm0.00$ & $6.67\pm0.00$ & $2.86\pm0.00$ \\
+CLIP & S4 & E4 & CE+Ord$_{0.1}$ & $42.14\pm1.25$ & $41.34\pm1.07$ & $41.76\pm1.81$ & $40.66\pm1.21$ & $19.64\pm0.47$ \\
+CLIP & S4 & E4 & CE+Ord$_{0.5}$ & $41.76\pm1.22$ & $41.17\pm1.06$ & $41.62\pm0.96$ & $40.70\pm0.85$ & $19.52\pm0.78$ \\
+CLIP & S4 & E4 & CE+Ord$_{1.0}$ & $42.48\pm1.11$ & $41.70\pm0.99$ & $41.62\pm1.29$ & $40.63\pm0.87$ & $19.64\pm0.97$ \\
+CLIP & S4 & E4 & CE+PM$_{0.1}$ & $42.02\pm0.43$ & $41.10\pm0.46$ & $40.69\pm1.92$ & $39.85\pm1.60$ & $19.26\pm0.61$ \\
+CLIP & S4 & E4 & CE+PM$_{0.5}$ & $42.00\pm0.40$ & $41.23\pm0.24$ & $41.83\pm2.68$ & $41.58\pm2.61$ & $19.81\pm0.88$ \\
+CLIP & S4 & E4 & CE+PM$_{1.0}$ & $41.62\pm0.41$ & $40.89\pm0.13$ & $40.79\pm1.50$ & $40.31\pm1.17$ & $19.69\pm0.49$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

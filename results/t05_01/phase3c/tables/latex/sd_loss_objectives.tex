@@ -1,0 +1,65 @@
+\begin{table*}[t]
+\centering
+\caption{Validation mean and sample SD across seeds 42, 123, and 2026. Original selected-epoch objectives; values from different loss formulations are not directly comparable. (part 1 of 2)}
+\label{tab:t0501-sd-loss-objectives-1}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llllrrr}
+\toprule
+model & strategy & E & objective & Train objective & Val. objective & Selected epoch \\
+\midrule
+clip & S4 & 4 & CE & 2.4330 $\pm$ 0.1057 & 2.6646 $\pm$ 0.1062 & 67.3 $\pm$ 15.9 \\
+clip & S4 & 3 & CE & 2.3836 $\pm$ 0.0964 & 2.6432 $\pm$ 0.0791 & 69.7 $\pm$ 9.1 \\
+clip & S4 & 2 & CE & 2.7472 $\pm$ 0.2816 & 2.8096 $\pm$ 0.2698 & 69.0 $\pm$ 6.9 \\
+siglip & S4 & 5 & CE & 2.5984 $\pm$ 0.0911 & 2.7047 $\pm$ 0.0972 & 59.0 $\pm$ 28.2 \\
+siglip & S4 & 4 & CE & 2.1726 $\pm$ 0.7984 & 3.5505 $\pm$ 1.5572 & 67.7 $\pm$ 15.5 \\
+clip & S4 & 3 & CE + PhysMAE (0.1) & 2.4689 $\pm$ 0.1467 & 2.6792 $\pm$ 0.0768 & 60.3 $\pm$ 12.7 \\
+clip & S4 & 3 & CE + PhysMAE (0.5) & 2.5932 $\pm$ 0.1863 & 2.8990 $\pm$ 0.0417 & 66.0 $\pm$ 12.3 \\
+clip & S4 & 3 & CE + PhysMAE (1) & 2.7462 $\pm$ 0.0658 & 3.0650 $\pm$ 0.1071 & 75.0 $\pm$ 6.1 \\
+clip & S4 & 3 & CE + Ord (0.1) & 2.3852 $\pm$ 0.0726 & 2.7126 $\pm$ 0.0640 & 72.3 $\pm$ 5.8 \\
+clip & S4 & 3 & CE + Ord (0.5) & 2.4812 $\pm$ 0.1109 & 2.7929 $\pm$ 0.0622 & 61.0 $\pm$ 7.9 \\
+clip & S4 & 3 & CE + Ord (1) & 2.6707 $\pm$ 0.0216 & 2.8386 $\pm$ 0.1051 & 58.7 $\pm$ 4.0 \\
+clip & S4 & 3 & PhysMAE & 0.5861 $\pm$ 0.0003 & 0.5857 $\pm$ 0.0000 & 1.0 $\pm$ 0.0 \\
+clip & S4 & 4 & CE + PhysMAE (0.1) & 2.4513 $\pm$ 0.1452 & 2.7482 $\pm$ 0.1213 & 66.0 $\pm$ 11.3 \\
+clip & S4 & 4 & CE + PhysMAE (0.5) & 2.5575 $\pm$ 0.1516 & 2.9528 $\pm$ 0.1613 & 67.0 $\pm$ 4.6 \\
+clip & S4 & 4 & CE + PhysMAE (1) & 2.7530 $\pm$ 0.2414 & 3.2082 $\pm$ 0.1794 & 69.7 $\pm$ 11.7 \\
+clip & S4 & 4 & CE + Ord (0.1) & 2.4254 $\pm$ 0.0805 & 2.6701 $\pm$ 0.1001 & 70.7 $\pm$ 6.8 \\
+clip & S4 & 4 & CE + Ord (0.5) & 2.5325 $\pm$ 0.1024 & 2.7543 $\pm$ 0.1035 & 69.3 $\pm$ 10.8 \\
+clip & S4 & 4 & CE + Ord (1) & 2.6078 $\pm$ 0.0916 & 2.8881 $\pm$ 0.1099 & 72.0 $\pm$ 6.1 \\
+clip & S4 & 4 & PhysMAE & 0.5871 $\pm$ 0.0009 & 0.5857 $\pm$ 0.0000 & 1.0 $\pm$ 0.0 \\
+clip & S4 & 2 & CE + PhysMAE (0.1) & 2.7806 $\pm$ 0.2974 & 2.8648 $\pm$ 0.2658 & 74.7 $\pm$ 3.8 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\caption{Validation mean and sample SD across seeds 42, 123, and 2026. Original selected-epoch objectives; values from different loss formulations are not directly comparable. (part 2 of 2)}
+\label{tab:t0501-sd-loss-objectives-2}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llllrrr}
+\toprule
+model & strategy & E & objective & Train objective & Val. objective & Selected epoch \\
+\midrule
+clip & S4 & 2 & CE + PhysMAE (0.5) & 2.9906 $\pm$ 0.3267 & 3.0790 $\pm$ 0.3034 & 75.0 $\pm$ 3.0 \\
+clip & S4 & 2 & CE + PhysMAE (1) & 3.2845 $\pm$ 0.3488 & 3.3371 $\pm$ 0.3774 & 63.0 $\pm$ 18.2 \\
+clip & S4 & 2 & CE + Ord (0.1) & 2.7444 $\pm$ 0.3290 & 2.8362 $\pm$ 0.2753 & 72.0 $\pm$ 8.5 \\
+clip & S4 & 2 & CE + Ord (0.5) & 2.8697 $\pm$ 0.3043 & 2.9359 $\pm$ 0.3026 & 75.0 $\pm$ 4.0 \\
+clip & S4 & 2 & CE + Ord (1) & 3.0119 $\pm$ 0.3125 & 3.0924 $\pm$ 0.2846 & 66.0 $\pm$ 13.0 \\
+clip & S4 & 2 & PhysMAE & 0.5861 $\pm$ 0.0001 & 0.5857 $\pm$ 0.0000 & 1.0 $\pm$ 0.0 \\
+siglip & S4 & 5 & CE + PhysMAE (0.1) & 2.5786 $\pm$ 0.1328 & 2.7728 $\pm$ 0.0856 & 56.3 $\pm$ 22.9 \\
+siglip & S4 & 5 & CE + PhysMAE (0.5) & 2.6747 $\pm$ 0.2329 & 3.0635 $\pm$ 0.2699 & 60.0 $\pm$ 26.0 \\
+siglip & S4 & 5 & CE + PhysMAE (1) & 2.9045 $\pm$ 0.2318 & 3.2786 $\pm$ 0.2200 & 60.3 $\pm$ 26.3 \\
+siglip & S4 & 5 & CE + Ord (0.1) & 2.6439 $\pm$ 0.0721 & 2.7109 $\pm$ 0.0745 & 59.7 $\pm$ 31.8 \\
+siglip & S4 & 5 & CE + Ord (0.5) & 2.7483 $\pm$ 0.0850 & 2.8047 $\pm$ 0.0665 & 54.0 $\pm$ 27.2 \\
+siglip & S4 & 5 & CE + Ord (1) & 2.8188 $\pm$ 0.0819 & 2.9572 $\pm$ 0.0910 & 53.3 $\pm$ 25.6 \\
+siglip & S4 & 5 & PhysMAE & 0.5883 $\pm$ 0.0035 & 0.5857 $\pm$ 0.0000 & 1.0 $\pm$ 0.0 \\
+siglip & S4 & 4 & CE + PhysMAE (0.1) & 2.4398 $\pm$ 0.3985 & 3.0126 $\pm$ 0.5936 & 61.7 $\pm$ 19.9 \\
+siglip & S4 & 4 & CE + PhysMAE (0.5) & 2.7855 $\pm$ 0.2135 & 2.9886 $\pm$ 0.1403 & 60.0 $\pm$ 20.1 \\
+siglip & S4 & 4 & CE + PhysMAE (1) & 2.7203 $\pm$ 0.6326 & 3.5516 $\pm$ 0.8179 & 69.0 $\pm$ 12.5 \\
+siglip & S4 & 4 & CE + Ord (0.1) & 2.6634 $\pm$ 0.1038 & 2.6965 $\pm$ 0.1201 & 62.0 $\pm$ 30.3 \\
+siglip & S4 & 4 & CE + Ord (0.5) & 2.5862 $\pm$ 0.2777 & 2.9289 $\pm$ 0.3096 & 61.7 $\pm$ 26.7 \\
+siglip & S4 & 4 & CE + Ord (1) & 2.7777 $\pm$ 0.1533 & 2.9431 $\pm$ 0.1946 & 63.0 $\pm$ 27.7 \\
+siglip & S4 & 4 & PhysMAE & 0.5877 $\pm$ 0.0023 & 0.5857 $\pm$ 0.0000 & 1.0 $\pm$ 0.0 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

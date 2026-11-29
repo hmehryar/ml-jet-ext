@@ -1,0 +1,18 @@
+\section{Extended Validation Evaluation}
+All results use the predefined validation split (1,400 aggregates per seed). No held-out test evaluation was performed in this extension. We report the mean and sample standard deviation across seeds 42, 123, and 2026. Macro-F1 uses explicit class labels and zero for undefined precision or recall. Balanced support makes weighted F1 equal to macro-F1; micro-F1 equals accuracy. Joint classes use the Cartesian product of the seven $\alpha_s$ and five $Q_0$ classes. Historical joint F1 is unavailable from epoch logs and is not imputed. The selected systems have exact joint F1 computed from cached logits. Historical multi-head checkpoints are selected by validation joint accuracy, and specialists by validation macro-F1. Ties use the earliest epoch. Standardized CE and joint NLL use natural logarithms; joint NLL is the sum of the two marginal CE values. Original objective losses are reported separately and are not directly comparable across different formulations. The CE references for the multi-head loss ablation reuse matched T04-06 runs. The specialist default criterion is CE. Paired differences are descriptive, not significance tests.
+\input{tables/latex/sa_joint.tex}
+\input{tables/latex/sb_specialists.tex}
+\input{tables/latex/sc_strategy_performance.tex}
+\input{tables/latex/sc_strategy_objectives.tex}
+\input{tables/latex/sd_loss_performance.tex}
+\input{tables/latex/sd_loss_objectives.tex}
+\input{tables/latex/se_specialist_loss_performance.tex}
+\input{tables/latex/se_specialist_loss_objectives.tex}
+\input{tables/latex/sf_standardized_ce.tex}
+\input{tables/latex/sg_original_objective.tex}
+\input{tables/latex/sh_joint_tolerance.tex}
+\input{tables/latex/sh_alpha_errors.tex}
+\input{tables/latex/sh_q0_errors.tex}
+\input{tables/latex/si_paired.tex}
+\input{tables/latex/sj_per_class.tex}
+\input{supplementary/figure_captions.tex}

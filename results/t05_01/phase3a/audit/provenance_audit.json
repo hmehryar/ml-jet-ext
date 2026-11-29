@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "cache_count": 18,
+  "checkpoint_config_verification": "metadata_and_path_only",
+  "historical_artifacts_before": 41,
+  "historical_artifacts_after": 41,
+  "split_sha256": "b32725b5e4f3a8028cf1ac7082238d84356a304af0d9b044aec94a09ccf6df77"
+}

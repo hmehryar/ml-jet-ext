@@ -1,0 +1,31 @@
+\begin{table*}[!tp]
+\centering
+\caption{Full T04-10 single-head loss comparison: validation accuracy and macro-F1 (\%). The baseline CE trajectories continue from 80 to 200 epochs; the other objectives use fresh 200-epoch runs. Entries are means $\pm$ sample SD across seeds 42, 123, and 2026. CLIP.}
+\label{tab:t0501-se_specialist_loss_performance-clip}
+\small
+\setlength{\tabcolsep}{3pt}
+\tfit{%
+\begin{tabular}{@{}lllllrr@{}}
+\toprule
+Encoder & Task & Strategy & Input & Loss & Acc. & Macro-F1 \\
+\midrule
+CLIP & $\alpha_s$ & S4 & E3 & CE & $43.10\pm1.88$ & $42.40\pm1.82$ \\
+CLIP & $\alpha_s$ & S4 & E3 & PM & $14.29\pm0.00$ & $3.57\pm0.00$ \\
+CLIP & $\alpha_s$ & S4 & E3 & CE+Ord$_{0.1}$ & $43.76\pm1.70$ & $42.78\pm2.20$ \\
+CLIP & $\alpha_s$ & S4 & E3 & CE+Ord$_{0.5}$ & $44.17\pm2.13$ & $42.98\pm2.19$ \\
+CLIP & $\alpha_s$ & S4 & E3 & CE+Ord$_{1.0}$ & $43.43\pm1.45$ & $42.42\pm1.80$ \\
+CLIP & $\alpha_s$ & S4 & E3 & CE+PM$_{0.1}$ & $43.55\pm1.84$ & $42.49\pm2.05$ \\
+CLIP & $\alpha_s$ & S4 & E3 & CE+PM$_{0.5}$ & $43.05\pm1.34$ & $42.50\pm1.78$ \\
+CLIP & $\alpha_s$ & S4 & E3 & CE+PM$_{1.0}$ & $44.05\pm2.07$ & $43.18\pm2.22$ \\
+CLIP & $Q_0$ & S4 & E4 & CE & $41.24\pm1.61$ & $40.27\pm1.52$ \\
+CLIP & $Q_0$ & S4 & E4 & PM & $20.00\pm0.00$ & $6.67\pm0.00$ \\
+CLIP & $Q_0$ & S4 & E4 & CE+Ord$_{0.1}$ & $41.86\pm2.33$ & $41.12\pm2.46$ \\
+CLIP & $Q_0$ & S4 & E4 & CE+Ord$_{0.5}$ & $40.24\pm1.49$ & $39.82\pm1.05$ \\
+CLIP & $Q_0$ & S4 & E4 & CE+Ord$_{1.0}$ & $40.83\pm1.66$ & $40.37\pm1.28$ \\
+CLIP & $Q_0$ & S4 & E4 & CE+PM$_{0.1}$ & $40.81\pm0.86$ & $40.19\pm0.83$ \\
+CLIP & $Q_0$ & S4 & E4 & CE+PM$_{0.5}$ & $41.50\pm2.06$ & $41.20\pm1.82$ \\
+CLIP & $Q_0$ & S4 & E4 & CE+PM$_{1.0}$ & $41.45\pm2.39$ & $41.21\pm2.31$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

@@ -1,0 +1,35 @@
+\begin{table*}[!tp]
+\centering
+\caption{T04-06 original objective at each joint-accuracy-selected checkpoint (80 epochs per run). Entries are means $\pm$ sample SD across seeds 42, 123, and 2026. CLIP.}
+\label{tab:t0501-sc_strategy_objectives-clip}
+\small
+\setlength{\tabcolsep}{3pt}
+\tfit{%
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+Encoder & Strategy & Input & Train loss & Val. loss & Selected epoch \\
+\midrule
+CLIP & S1 & E1 & $3.3359\pm0.0404$ & $3.3760\pm0.0339$ & $42.3\pm13.6$ \\
+CLIP & S1 & E2 & $3.1992\pm0.0903$ & $3.2280\pm0.1036$ & $70.0\pm10.4$ \\
+CLIP & S1 & E3 & $3.1682\pm0.0407$ & $3.1976\pm0.0303$ & $69.0\pm11.0$ \\
+CLIP & S1 & E4 & $3.2018\pm0.0445$ & $3.2255\pm0.0508$ & $61.3\pm14.6$ \\
+CLIP & S1 & E5 & $3.1434\pm0.0194$ & $3.1612\pm0.0148$ & $65.7\pm3.2$ \\
+CLIP & S2 & E1 & $2.8896\pm0.0313$ & $3.0278\pm0.0315$ & $5.7\pm0.6$ \\
+CLIP & S2 & E2 & $2.8704\pm0.0870$ & $2.9131\pm0.0436$ & $5.0\pm1.0$ \\
+CLIP & S2 & E3 & $2.7611\pm0.1643$ & $2.9914\pm0.1297$ & $6.0\pm1.0$ \\
+CLIP & S2 & E4 & $2.6998\pm0.3198$ & $3.0755\pm0.1210$ & $7.7\pm2.9$ \\
+CLIP & S2 & E5 & $2.7098\pm0.4627$ & $3.1499\pm0.3137$ & $4.7\pm2.1$ \\
+CLIP & S3 & E1 & $2.9150\pm0.2536$ & $3.3171\pm0.3735$ & $10.3\pm4.5$ \\
+CLIP & S3 & E2 & $1.7158\pm1.4698$ & $6.2282\pm5.5760$ & $18.7\pm10.0$ \\
+CLIP & S3 & E3 & $1.8652\pm1.6230$ & $8.3307\pm9.3094$ & $27.7\pm30.7$ \\
+CLIP & S3 & E4 & $2.1403\pm0.8415$ & $3.6255\pm1.1479$ & $14.3\pm3.5$ \\
+CLIP & S3 & E5 & $0.8604\pm1.2784$ & $8.5918\pm4.9927$ & $21.7\pm8.0$ \\
+CLIP & S4 & E1 & $2.9649\pm0.0988$ & $3.0846\pm0.0945$ & $59.7\pm16.3$ \\
+CLIP & S4 & E2 & $2.7472\pm0.2816$ & $2.8096\pm0.2698$ & $69.0\pm6.9$ \\
+CLIP & S4 & E3 & $2.3836\pm0.0964$ & $2.6432\pm0.0791$ & $69.7\pm9.1$ \\
+CLIP & S4 & E4 & $2.4330\pm0.1057$ & $2.6646\pm0.1062$ & $67.3\pm15.9$ \\
+CLIP & S4 & E5 & $2.6051\pm0.1738$ & $2.7690\pm0.0008$ & $71.3\pm7.5$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

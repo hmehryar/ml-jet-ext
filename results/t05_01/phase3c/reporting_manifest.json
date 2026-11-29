@@ -1,0 +1,473 @@
+{
+  "status": "PASS",
+  "input_artifacts": 51,
+  "historical_comparisons": 240,
+  "historical_max_difference": 1.4210854715202004e-14,
+  "cross_phase_comparisons": 126,
+  "tables": {
+    "sa_joint": 6,
+    "sb_specialists": 4,
+    "sc_strategy_performance": 40,
+    "sc_strategy_objectives": 40,
+    "sd_loss_performance": 40,
+    "sd_loss_objectives": 40,
+    "se_specialist_loss_performance": 32,
+    "se_specialist_loss_objectives": 32,
+    "sf_standardized_ce": 10,
+    "sg_original_objective": 6,
+    "sh_joint_tolerance": 6,
+    "sh_alpha_errors": 6,
+    "sh_q0_errors": 6,
+    "si_paired": 5,
+    "sj_per_class": 306
+  },
+  "figure_pairs": 30,
+  "scope": "validation only",
+  "limitations": [
+    "historical joint F1 unavailable outside selected cached systems",
+    "table numbering and layout require manuscript integration review"
+  ],
+  "input_manifests": {
+    "t05_01/phase3a/evaluation/val/evaluation_manifest.json": "f1a9ede3fef1ce0903244cc05c8eaf743e8bf067608e704501ea82dd1a26ef30",
+    "t05_01/phase3b/recovery_manifest.json": "df5874fc1eed366635415bae230b01780125430f892e990cd60d5977bee856cc",
+    "t04_06/manuscript/t04_06_summary_40_configs.csv": "4ade2a5db91efaeb256bc3e67bc6940414d6f0adec60f6c94779ffc193443317"
+  },
+  "artifacts": [
+    {
+      "path": "audit/reporting_audit.json",
+      "sha256": "b011b07e4e259bbd4dd5112961dae67ab50c5c58788eefca240995ba4c26fb8f"
+    },
+    {
+      "path": "figures/pdf/f01_joint_accuracy_f1.pdf",
+      "sha256": "5da86db9cafdb4d2128606ab741df68adf97afb63f3cf36d45793a2deb5909f4"
+    },
+    {
+      "path": "figures/pdf/f02_marginal_accuracy_f1.pdf",
+      "sha256": "b2c69190c80239dd96b9ace11b9680f55f142f9efed4bec17847f4a3dfbe7e72"
+    },
+    {
+      "path": "figures/pdf/f03_specialists.pdf",
+      "sha256": "c5b680d2070d76b132568a4ca4418b6da58b905f30bceca8cb45f3fcfe65ea0d"
+    },
+    {
+      "path": "figures/pdf/f04_clip_moments.pdf",
+      "sha256": "18fb0d84ce5ea232c4fe65310ce1ccf218447bcd46f1888ffafa1a58f5853024"
+    },
+    {
+      "path": "figures/pdf/f05_siglip_moments.pdf",
+      "sha256": "0e071b384bed929992f34237b073c04e554d056b6a5180c07470cc25bc1addf0"
+    },
+    {
+      "path": "figures/pdf/f06_clip_S4_e2_loss.pdf",
+      "sha256": "41f293de481f1ad828b14884a017e322b54a24cb127bc47bdb2b297c0dac8fc1"
+    },
+    {
+      "path": "figures/pdf/f06_clip_S4_e3_loss.pdf",
+      "sha256": "9524a2e1812f7a871be8d5f8e9c3782136a570ee569f012915e377c268ae27f2"
+    },
+    {
+      "path": "figures/pdf/f06_clip_S4_e4_loss.pdf",
+      "sha256": "60636034c537b027322437b82be9d26a3c3084ead40ce0f770d2f51b3a3b5813"
+    },
+    {
+      "path": "figures/pdf/f06_siglip_S4_e4_loss.pdf",
+      "sha256": "4967fcb239e31a0f5f83fe4a1a86442c18f63e09242bb02e8ebffbdb4007c0a2"
+    },
+    {
+      "path": "figures/pdf/f06_siglip_S4_e5_loss.pdf",
+      "sha256": "a2b7e1af447f24f212d96d5538814ca8239c1d390582f4d97a69b127d8c21f20"
+    },
+    {
+      "path": "figures/pdf/f07_clip_alpha_only_loss.pdf",
+      "sha256": "f41aff1c3244f3c667c0407dd594ef22953a1c65c1e710e17b29da48b61cc3f3"
+    },
+    {
+      "path": "figures/pdf/f07_clip_q0_only_loss.pdf",
+      "sha256": "95ddbd265e19354b2a0b484c1ac7a226a662345a3b454f665a757d67e0a100f7"
+    },
+    {
+      "path": "figures/pdf/f07_siglip_alpha_only_loss.pdf",
+      "sha256": "9c0562db199847ef1cd9b6c62cf5c053b32d08126fd542cc193f2365435c694b"
+    },
+    {
+      "path": "figures/pdf/f07_siglip_q0_only_loss.pdf",
+      "sha256": "855f1d734a791a29e48693b9df4378cfb3f34c5541cc0ec2a18affec1cd33cb0"
+    },
+    {
+      "path": "figures/pdf/f08_standardized_loss.pdf",
+      "sha256": "ef1487ea3e67a3607459a2ec320bfa0c2b94014ed5f5b5e07ad14e20682ccb38"
+    },
+    {
+      "path": "figures/pdf/f09_clip_alpha_curves.pdf",
+      "sha256": "54731352993a43c2832728b635274fc5cbd28c1fb80e65f69d8db5d35cc2b4eb"
+    },
+    {
+      "path": "figures/pdf/f09_clip_joint_curves.pdf",
+      "sha256": "cd0985933272787585f68c7cf3aad9d1f7a1ccfd586c37c879652a5d4183306d"
+    },
+    {
+      "path": "figures/pdf/f09_clip_q0_curves.pdf",
+      "sha256": "b3456af01bbfef41c2e4d7fbecd7081798bb4048019c11bea892b49417e79981"
+    },
+    {
+      "path": "figures/pdf/f09_siglip_alpha_curves.pdf",
+      "sha256": "d242224e2b3cd5563667fb6acb0163d6a30fe01cfa42668532b96118e4d357f2"
+    },
+    {
+      "path": "figures/pdf/f09_siglip_joint_curves.pdf",
+      "sha256": "12a654b437ae0afd98745625ba27588814f4aa6f1448ea7ea3b005751c286a06"
+    },
+    {
+      "path": "figures/pdf/f09_siglip_q0_curves.pdf",
+      "sha256": "4965c2a331433bafd94011e7d5ebdecff9a7b667589f2d2991d70ffb674f832b"
+    },
+    {
+      "path": "figures/pdf/f10_1_joint_f1.pdf",
+      "sha256": "e7b109d841e7ac7f6937a07bda7ddb38232a17ea131709ba463be4f28b961769"
+    },
+    {
+      "path": "figures/pdf/f10_2_joint_f1.pdf",
+      "sha256": "25671937b2d904acf0c3806f168037ce169ac6c57abb9a1c46ad42e93a6a991c"
+    },
+    {
+      "path": "figures/pdf/f10_3_joint_f1.pdf",
+      "sha256": "8cc6ddd6eee3b74f02542468b01a0d8b36b9b49d6dd2f8f2f018bbae6c462952"
+    },
+    {
+      "path": "figures/pdf/f10_4_joint_f1.pdf",
+      "sha256": "fc50af44986092d54214b50b5db9eeef93e5ee94953d9384c514e5982cf6d4b5"
+    },
+    {
+      "path": "figures/pdf/f10_5_joint_f1.pdf",
+      "sha256": "aa8e408a38a7def76365ccd310eadafe1790dc55c1a1347ed272efdede1c6f76"
+    },
+    {
+      "path": "figures/pdf/f10_6_joint_f1.pdf",
+      "sha256": "0fbf0a79f63d4ee42afda6e37ad7f791bacf7d5dd1efdabf0d0fdcbeae0b1851"
+    },
+    {
+      "path": "figures/pdf/f11_alpha_f1.pdf",
+      "sha256": "3b91d2ba18a25c7067e4c00e04a35b282d6bc379b5aea504729fef0a835f6fe3"
+    },
+    {
+      "path": "figures/pdf/f11_q0_f1.pdf",
+      "sha256": "44ed86e375e919e0bba8c6cfbdab95d00a67dc37e79765332c350fcb2b52f221"
+    },
+    {
+      "path": "figures/pdf/f12_paired_differences.pdf",
+      "sha256": "3199a3f762ae578e13519f1b83e5d2293dcfbaf585f4c271879b85eda00a1b37"
+    },
+    {
+      "path": "figures/png/f01_joint_accuracy_f1.png",
+      "sha256": "4784975c34d38d046ba30ae2f438a7e732710e59a581d50fe7eef9d8bf05b170"
+    },
+    {
+      "path": "figures/png/f02_marginal_accuracy_f1.png",
+      "sha256": "dfea49ea6496202308bf931db380278c29e20ed41c961d8df3474aa7f48439fa"
+    },
+    {
+      "path": "figures/png/f03_specialists.png",
+      "sha256": "389c08e01649bcbc8437a3eb1bf2667fb4604cbb4aff3d41b707363aa7b4b98e"
+    },
+    {
+      "path": "figures/png/f04_clip_moments.png",
+      "sha256": "c8eef471bb71d90724d9a6caf0063f27ece84decb3fced9114377930706704b3"
+    },
+    {
+      "path": "figures/png/f05_siglip_moments.png",
+      "sha256": "cbc4508262eef937cd4bd8fba9a093518e9a865c5594bce9dc0280d637eb8118"
+    },
+    {
+      "path": "figures/png/f06_clip_S4_e2_loss.png",
+      "sha256": "203170969ac19e3b737b50e7175aabe1d813814fe676d264d3e82cd0cbc3b4bf"
+    },
+    {
+      "path": "figures/png/f06_clip_S4_e3_loss.png",
+      "sha256": "257a89137eef964fb053588ea6abe3df85d019a22ed6d6eb0e8b60a2de09f6fc"
+    },
+    {
+      "path": "figures/png/f06_clip_S4_e4_loss.png",
+      "sha256": "f381636fdbf3fe86184dbcd9154033bb6f5605bb39bce72556b47d9af6c4316d"
+    },
+    {
+      "path": "figures/png/f06_siglip_S4_e4_loss.png",
+      "sha256": "4bd8f50c796037cf036657cfc10fa4dca5ecf2ad2a1a1806bc305adae2deb86b"
+    },
+    {
+      "path": "figures/png/f06_siglip_S4_e5_loss.png",
+      "sha256": "b2e154b206c4baf3b10195dc30374bac10c6ed45fce6b0cb1842d214baba0bb3"
+    },
+    {
+      "path": "figures/png/f07_clip_alpha_only_loss.png",
+      "sha256": "691c3ef8d6c158737f205aaef140eeb6b0b631f3c6a2042beb243bc6927036ba"
+    },
+    {
+      "path": "figures/png/f07_clip_q0_only_loss.png",
+      "sha256": "80a56598b8f05747be04a15c140f0e18e3ff489eed9512f224d39ea82dd3083e"
+    },
+    {
+      "path": "figures/png/f07_siglip_alpha_only_loss.png",
+      "sha256": "89e76b5a6e64a772345a13b76a254174474e81a91c43eb689d90eb3111221e83"
+    },
+    {
+      "path": "figures/png/f07_siglip_q0_only_loss.png",
+      "sha256": "6d15a78b17542c31d535201a5c9d55c75e4bab5367cb07fe82e0b74545219007"
+    },
+    {
+      "path": "figures/png/f08_standardized_loss.png",
+      "sha256": "c546724268aad0636f9cc4ce467b43d8f758b3bcd82ff8745fdcd11954a0d8ca"
+    },
+    {
+      "path": "figures/png/f09_clip_alpha_curves.png",
+      "sha256": "d4febd63d7f8dc05ea0d59928cce22a753a7536df55dc8e119532b22a246f78f"
+    },
+    {
+      "path": "figures/png/f09_clip_joint_curves.png",
+      "sha256": "6acf83dae8e05a276c4fe75f342c166df3ff213885e15ce4fe853263b68e6680"
+    },
+    {
+      "path": "figures/png/f09_clip_q0_curves.png",
+      "sha256": "81035bcb45bfe3781c9a2454c2564f85c12219080517ca9e86a94430e947a5ce"
+    },
+    {
+      "path": "figures/png/f09_siglip_alpha_curves.png",
+      "sha256": "6cd377112886e4f52a23be6db1b7270bcac9f43a038fbdd60d222e6680f18b67"
+    },
+    {
+      "path": "figures/png/f09_siglip_joint_curves.png",
+      "sha256": "9d1711a37d6953d3e6906760441e7b178b7c8ff06be288751dd6c550c702e666"
+    },
+    {
+      "path": "figures/png/f09_siglip_q0_curves.png",
+      "sha256": "cc844e7832b0bda9bef1053672acfa2f17598a2351b02d0f8647996585355a17"
+    },
+    {
+      "path": "figures/png/f10_1_joint_f1.png",
+      "sha256": "9e83805296059d148bad594cadc701a55345669f3ebd8b8fcec6f3d47b2bd78a"
+    },
+    {
+      "path": "figures/png/f10_2_joint_f1.png",
+      "sha256": "88e113ce4fce7c1ce89d22d40b6587de66182316e641acff761da14cf13effc6"
+    },
+    {
+      "path": "figures/png/f10_3_joint_f1.png",
+      "sha256": "db5bd72ee317db27dea772ad4983023dc1b83fb8d2108294cb131250490161e3"
+    },
+    {
+      "path": "figures/png/f10_4_joint_f1.png",
+      "sha256": "8f7793e5c8e81cc0615be01052081715f62d532dabaed0f50f95b2184773c4c9"
+    },
+    {
+      "path": "figures/png/f10_5_joint_f1.png",
+      "sha256": "e4b3d2007dec7383418baca8653ba856f5e22bcd69425ad644e5d4a410f9a728"
+    },
+    {
+      "path": "figures/png/f10_6_joint_f1.png",
+      "sha256": "496a641ec1ce7f2791e2a687b83be3b47a480323f68846abb726ba85d12b2a65"
+    },
+    {
+      "path": "figures/png/f11_alpha_f1.png",
+      "sha256": "03662c82adc352f8c23edebe25cf6dc435ba8299b488b77210194cc1026d09f0"
+    },
+    {
+      "path": "figures/png/f11_q0_f1.png",
+      "sha256": "b266223d8e6f0e6ca18e881166ba5231fc83d5da70dad207f282430a943193dc"
+    },
+    {
+      "path": "figures/png/f12_paired_differences.png",
+      "sha256": "e2f8f1250b0779459ceae4f39fd51f16ee93fb10a8be7e2953f6aa98becdd5c8"
+    },
+    {
+      "path": "supplementary/extended_evaluation.tex",
+      "sha256": "4e0588c182b66e8e33695946f78ee06f03a4a703070516e32ecfbb2a54fdb8c6"
+    },
+    {
+      "path": "supplementary/figure_captions.tex",
+      "sha256": "e8e60afb43e551c453e8016f945e26195db94209719d1cbd7a3cd81e5e219f18"
+    },
+    {
+      "path": "tables/csv/historical_full_summary.csv",
+      "sha256": "1cabb9ad1ff73bf146462bfbabc186b749b394fdc7e5b46b447c75fc7bd541f0"
+    },
+    {
+      "path": "tables/csv/sa_joint.csv",
+      "sha256": "985ee5edfb4a8b68ccd9565f4848e823cc9dfee4c22d74e6fa87c815a247c029"
+    },
+    {
+      "path": "tables/csv/sb_specialists.csv",
+      "sha256": "4e00962d35cb3c1435b091958c7bd8496deba779f95e5f0f47472089b2ca6b50"
+    },
+    {
+      "path": "tables/csv/sc_strategy_objectives.csv",
+      "sha256": "27f2a84a9e22a9fe83407345bcdda2a881b61cc6571e20663e541d83a2553c16"
+    },
+    {
+      "path": "tables/csv/sc_strategy_performance.csv",
+      "sha256": "900ca3fe82c14d66a5a9d920af6be72b531ee0218123012aaff502690219dec4"
+    },
+    {
+      "path": "tables/csv/sd_loss_objectives.csv",
+      "sha256": "4a5d8060a0d87f253ecfa3f89be2dfb0914ca42624562807480c6918518a1890"
+    },
+    {
+      "path": "tables/csv/sd_loss_performance.csv",
+      "sha256": "a025b6da7ec29e6921e1bbd4bd67815ba6d0c2c418d3a7461021ad60fb19340b"
+    },
+    {
+      "path": "tables/csv/se_specialist_loss_objectives.csv",
+      "sha256": "2becb16756b333398304962665d26a2af0c17f532b966d20072d6e37afbbdc09"
+    },
+    {
+      "path": "tables/csv/se_specialist_loss_performance.csv",
+      "sha256": "ce917c2c0d68435e911b73da021a5dbcf0cf000d08c07529a42c02c7eab59363"
+    },
+    {
+      "path": "tables/csv/sf_standardized_ce.csv",
+      "sha256": "70cb0692849e1bc278fcf0ec945ad39e2f30f002295d273268cf067840a17443"
+    },
+    {
+      "path": "tables/csv/sg_original_objective.csv",
+      "sha256": "072ea6eebc49c2d9e172042bb8da21a76cee5cb5607e8cb00fe5f7a4785fd7e6"
+    },
+    {
+      "path": "tables/csv/sh_alpha_errors.csv",
+      "sha256": "3aed989e2c13d16316a15c54f59ee7945a60c2eb97cbabaa91d4edacd9e15248"
+    },
+    {
+      "path": "tables/csv/sh_joint_tolerance.csv",
+      "sha256": "938e1145553a67c63579ed099cc2fa85f1ac202fba4ab651894380c74a5d2574"
+    },
+    {
+      "path": "tables/csv/sh_q0_errors.csv",
+      "sha256": "8cf8eabd42ca1233cc9fb2580189f75c6b396a258c3779e6ccca6303c9301a8f"
+    },
+    {
+      "path": "tables/csv/si_paired.csv",
+      "sha256": "3dc236869ce8294d7162bcd107ef952aaf1c34ff819f2b6209c8fab0cc87807e"
+    },
+    {
+      "path": "tables/csv/sj_per_class.csv",
+      "sha256": "108fc9b37e96cd7d173bdfa17e235bef10420d26ce3edd3f1608fdfd74dfefa9"
+    },
+    {
+      "path": "tables/latex/sa_joint.tex",
+      "sha256": "d2e4278b6eaf333b6505d6455d642f0532f6f534e268ec6168ce78f4381e46e8"
+    },
+    {
+      "path": "tables/latex/sb_specialists.tex",
+      "sha256": "f70ae74fc225948e91966a18c4a039a29f87c1fa5bb6e2c4a178d21c44f6fb01"
+    },
+    {
+      "path": "tables/latex/sc_strategy_objectives.tex",
+      "sha256": "46a689b66237fcf0d058697822850848277bfa5eaacef33b1a912a68a0ce1202"
+    },
+    {
+      "path": "tables/latex/sc_strategy_performance.tex",
+      "sha256": "abef101446669b9748d0a0907645842d3cb3ef95407833bb24130fef4bb2a759"
+    },
+    {
+      "path": "tables/latex/sd_loss_objectives.tex",
+      "sha256": "9a8ecd575c0256f8fb05913018031347bb69631b2c3fa551138fd15064eeb291"
+    },
+    {
+      "path": "tables/latex/sd_loss_performance.tex",
+      "sha256": "408a5b58175197cf9a18aaced900736b4042aed19a6f862f75e411f2789b84a8"
+    },
+    {
+      "path": "tables/latex/se_specialist_loss_objectives.tex",
+      "sha256": "842e31c431e5600b1ee52dd5b4118743e8f12cdf91d91f95c79cff636a894a54"
+    },
+    {
+      "path": "tables/latex/se_specialist_loss_performance.tex",
+      "sha256": "3f3465b453ac99fee41d65031861697fbcba5f05143060d249cfb892e0a89c03"
+    },
+    {
+      "path": "tables/latex/sf_standardized_ce.tex",
+      "sha256": "d84b3b1c4293da55b6a1a092f0518e3d82cb9289ee629d0be363ad5cc78755a9"
+    },
+    {
+      "path": "tables/latex/sg_original_objective.tex",
+      "sha256": "a11f55cdceafa9d31cd276ac063cc0d2c36b8ea9838d38ee258eda709e2e2fb6"
+    },
+    {
+      "path": "tables/latex/sh_alpha_errors.tex",
+      "sha256": "82271490f346e23e7704920dcdaf378833b2ab0baed1b753212dab862da56c93"
+    },
+    {
+      "path": "tables/latex/sh_joint_tolerance.tex",
+      "sha256": "0f89569caff212ee433d4b92c898b8ee22f4c99e20d8a62fb3c51256a84d20ba"
+    },
+    {
+      "path": "tables/latex/sh_q0_errors.tex",
+      "sha256": "5a0cf121fee2b2fb0c90fb9bf7897968112553760ca7861e740635609245f4ab"
+    },
+    {
+      "path": "tables/latex/si_paired.tex",
+      "sha256": "d24490fa7c3bd7e3a5515f86ad51b5f61b1486fbcf46196031ac4c8228332f1e"
+    },
+    {
+      "path": "tables/latex/sj_per_class.tex",
+      "sha256": "aa0521867eb69d36ae86e4d56c899f1354ec6fa8ebc9d93a425c672567681024"
+    },
+    {
+      "path": "tables/markdown/sa_joint.md",
+      "sha256": "22d8473a644b8a2bba983c40d7766cac72ac757e0996b2826afe9cbe78a59ed0"
+    },
+    {
+      "path": "tables/markdown/sb_specialists.md",
+      "sha256": "1172ecc20b279ac379fdb8f51773514ce7dd7e766ae2dc64a36ff619338545f3"
+    },
+    {
+      "path": "tables/markdown/sc_strategy_objectives.md",
+      "sha256": "f8d0cd4ea215881003337c19751424989a4f90a5b13463c7763465d27193e8cc"
+    },
+    {
+      "path": "tables/markdown/sc_strategy_performance.md",
+      "sha256": "ed238c836b4914b4170c2bac32bb848bc6cd33670089de3b69b223573687c739"
+    },
+    {
+      "path": "tables/markdown/sd_loss_objectives.md",
+      "sha256": "f860a43f4a73e7dc00b5bd641654e28112bd9ba9696ad586c88eed3cb1be00fc"
+    },
+    {
+      "path": "tables/markdown/sd_loss_performance.md",
+      "sha256": "10f5e5ce8606fdb21df5d25a35d9082ed3108a6d6466e3de0233d931f15bbc32"
+    },
+    {
+      "path": "tables/markdown/se_specialist_loss_objectives.md",
+      "sha256": "fd11251ce6d2d88310211e16e0b30425c5b25c1d1340cc9342885fd1554a6718"
+    },
+    {
+      "path": "tables/markdown/se_specialist_loss_performance.md",
+      "sha256": "925dff672daf126bc4cac86d2a1b2b611fa6df245e3371b74d055ad3f37c52ef"
+    },
+    {
+      "path": "tables/markdown/sf_standardized_ce.md",
+      "sha256": "f7f5d7209074e6e830af6dbb14141b813d9d600f89dceae4a7ce02be84f4bd25"
+    },
+    {
+      "path": "tables/markdown/sg_original_objective.md",
+      "sha256": "3f517bc553cbeae21e5dd612922980b4d883e9ee79bf12115f68d8d76922d97f"
+    },
+    {
+      "path": "tables/markdown/sh_alpha_errors.md",
+      "sha256": "df732d16cd9d050fb12d01d9a80d5e391d171330a1fd2c823f52545cd0ec5011"
+    },
+    {
+      "path": "tables/markdown/sh_joint_tolerance.md",
+      "sha256": "a91199b9793bbde0d199754c583be8acf7df594ef760499c6106238d31b2c8db"
+    },
+    {
+      "path": "tables/markdown/sh_q0_errors.md",
+      "sha256": "f23abe2a23cf5f3d1d75c67ad0b25d70f5ef0eb5433bb65a1c37aa3894031f1c"
+    },
+    {
+      "path": "tables/markdown/si_paired.md",
+      "sha256": "fabe2ce1895e4f90294e4b9815c56ada45ea0fa8d0e6a658860e8b6aac0ed98f"
+    },
+    {
+      "path": "tables/markdown/sj_per_class.md",
+      "sha256": "d40cc650ca22c3abd3aad63ef88ca9bd4c095a56087ac0f87d22b39f74daef22"
+    }
+  ]
+}

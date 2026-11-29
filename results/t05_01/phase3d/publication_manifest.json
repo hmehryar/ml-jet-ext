@@ -1,0 +1,214 @@
+{
+  "status": "PASS",
+  "input_manifest_sha256": "92bebbf10bcbef5b6201479080818bb6a9e387b02cde8d1a64f06dc2550fee49",
+  "input_artifacts": 109,
+  "table_files": 20,
+  "refined_figure_pairs": 9,
+  "reused_curve_pairs": 6,
+  "artifacts": [
+    {
+      "path": "figures/t05_01/curve_clip_alpha.pdf",
+      "sha256": "54731352993a43c2832728b635274fc5cbd28c1fb80e65f69d8db5d35cc2b4eb"
+    },
+    {
+      "path": "figures/t05_01/curve_clip_alpha.png",
+      "sha256": "d4febd63d7f8dc05ea0d59928cce22a753a7536df55dc8e119532b22a246f78f"
+    },
+    {
+      "path": "figures/t05_01/curve_clip_joint.pdf",
+      "sha256": "cd0985933272787585f68c7cf3aad9d1f7a1ccfd586c37c879652a5d4183306d"
+    },
+    {
+      "path": "figures/t05_01/curve_clip_joint.png",
+      "sha256": "6acf83dae8e05a276c4fe75f342c166df3ff213885e15ce4fe853263b68e6680"
+    },
+    {
+      "path": "figures/t05_01/curve_clip_q0.pdf",
+      "sha256": "b3456af01bbfef41c2e4d7fbecd7081798bb4048019c11bea892b49417e79981"
+    },
+    {
+      "path": "figures/t05_01/curve_clip_q0.png",
+      "sha256": "81035bcb45bfe3781c9a2454c2564f85c12219080517ca9e86a94430e947a5ce"
+    },
+    {
+      "path": "figures/t05_01/curve_siglip_alpha.pdf",
+      "sha256": "d242224e2b3cd5563667fb6acb0163d6a30fe01cfa42668532b96118e4d357f2"
+    },
+    {
+      "path": "figures/t05_01/curve_siglip_alpha.png",
+      "sha256": "6cd377112886e4f52a23be6db1b7270bcac9f43a038fbdd60d222e6680f18b67"
+    },
+    {
+      "path": "figures/t05_01/curve_siglip_joint.pdf",
+      "sha256": "12a654b437ae0afd98745625ba27588814f4aa6f1448ea7ea3b005751c286a06"
+    },
+    {
+      "path": "figures/t05_01/curve_siglip_joint.png",
+      "sha256": "9d1711a37d6953d3e6906760441e7b178b7c8ff06be288751dd6c550c702e666"
+    },
+    {
+      "path": "figures/t05_01/curve_siglip_q0.pdf",
+      "sha256": "4965c2a331433bafd94011e7d5ebdecff9a7b667589f2d2991d70ffb674f832b"
+    },
+    {
+      "path": "figures/t05_01/curve_siglip_q0.png",
+      "sha256": "cc844e7832b0bda9bef1053672acfa2f17598a2351b02d0f8647996585355a17"
+    },
+    {
+      "path": "figures/t05_01/joint_accuracy_f1.pdf",
+      "sha256": "15a430ff68079eb5149f494b84d4f5df9189ac6a56802f92c91933e44fc90454"
+    },
+    {
+      "path": "figures/t05_01/joint_accuracy_f1.png",
+      "sha256": "a02ece9ba5934203e58ca5323b2cb9d4e910731d8165cd8db0e3c43f6373dbd8"
+    },
+    {
+      "path": "figures/t05_01/joint_f1_heatmaps.pdf",
+      "sha256": "7a9285b2beb6ecd75953114d8f2e4ccf9a9c3b98fec3527ce5a071948b9296a0"
+    },
+    {
+      "path": "figures/t05_01/joint_f1_heatmaps.png",
+      "sha256": "9b37dcc9299ff9d2dfdd2525d3f59feb15e18122eb60c137e93315409c0c4d07"
+    },
+    {
+      "path": "figures/t05_01/marginal_accuracy_f1.pdf",
+      "sha256": "322179caa90e10e31b73d8029600624aa4183f668873b31aefeee3c2b60f6c76"
+    },
+    {
+      "path": "figures/t05_01/marginal_accuracy_f1.png",
+      "sha256": "82b1873b6a38b0adbb9a99feb09efa25e382a39528088ad95dac6d5bfa6e40ae"
+    },
+    {
+      "path": "figures/t05_01/marginal_f1.pdf",
+      "sha256": "4facda0760752e6369887b83a78c78c90957256073c2902cc24de78e6624648e"
+    },
+    {
+      "path": "figures/t05_01/marginal_f1.png",
+      "sha256": "e11297b99386975718755ca42931a4c321e48f6969100b1112426c039ca76428"
+    },
+    {
+      "path": "figures/t05_01/moment_ablation.pdf",
+      "sha256": "18f806316f2af331b23cc7ad1b4bbf882bc41acc1883a3542e8393611ff6c9b4"
+    },
+    {
+      "path": "figures/t05_01/moment_ablation.png",
+      "sha256": "aef5a098aa881065cc8b56108db83a3f9482b230d9e5c4df821d9ceb8aa08065"
+    },
+    {
+      "path": "figures/t05_01/multihead_loss_ablation.pdf",
+      "sha256": "ff4535ca78a02b313c67723ee7037edaf30e35f565879d7c5b2bc060b6bf839f"
+    },
+    {
+      "path": "figures/t05_01/multihead_loss_ablation.png",
+      "sha256": "4b87a07cceb90cbc34f83551bb5163a46626cc0fd72022c6c67f6ad0b44e3205"
+    },
+    {
+      "path": "figures/t05_01/paired_differences.pdf",
+      "sha256": "0bae49e05e7459b8dc2e1babce2c9a0ef2665f670692090ef9a43a1f365d8a5c"
+    },
+    {
+      "path": "figures/t05_01/paired_differences.png",
+      "sha256": "5685bb1338fa1fa228ce7f913ab41ab48c92639a63cebd20212855e8df664487"
+    },
+    {
+      "path": "figures/t05_01/specialist_loss_ablation.pdf",
+      "sha256": "b08f063e06e38f9252ff19b9846092ba6f6b0e1e5bd3a9f168eb85d30a932b52"
+    },
+    {
+      "path": "figures/t05_01/specialist_loss_ablation.png",
+      "sha256": "d9905f5d88694f89ca6801df44f30609ebb0de6d40e50faa0f9ab2bf9ffb637c"
+    },
+    {
+      "path": "figures/t05_01/standardized_losses.pdf",
+      "sha256": "c174c85c1dce5f708f9e20a152e165ac19f09e0c3225988ac4e716a2a1f3764c"
+    },
+    {
+      "path": "figures/t05_01/standardized_losses.png",
+      "sha256": "e87af220445a3980d4689cc5ba48591880a9f6dc02360cfbeef3c4f46732b210"
+    },
+    {
+      "path": "sec/X_suppl_t05_01_extended.tex",
+      "sha256": "2a4ee40ab3583c8255e8d8bb9c6a33749317dff62c3a98af757062d7655d0754"
+    },
+    {
+      "path": "sec/t05_01/sa_joint.tex",
+      "sha256": "1b6ae79e57babc8d22d0df8cbb56e12be89c2cb977c2c98404ff5cecc83f7626"
+    },
+    {
+      "path": "sec/t05_01/sb_specialists.tex",
+      "sha256": "ba56e6d95982f40308fbbaaddef6392e53dc915c2b55ed4f8aada05a1b3d3475"
+    },
+    {
+      "path": "sec/t05_01/sc_strategy_objectives_clip.tex",
+      "sha256": "6826fa382e5ec0855a7407ba744f7ec0677858600a3183c3f3da02093b02316e"
+    },
+    {
+      "path": "sec/t05_01/sc_strategy_objectives_siglip.tex",
+      "sha256": "69a73fa8eb88abb818c220b8fdf8ec1336b96c333f71513cfce8ceaa192462d1"
+    },
+    {
+      "path": "sec/t05_01/sc_strategy_performance_clip.tex",
+      "sha256": "1a532db2b1562356e4c468cfe60acfeca4536eaa7ab781dfefc30d2fbb755f1e"
+    },
+    {
+      "path": "sec/t05_01/sc_strategy_performance_siglip.tex",
+      "sha256": "42086f30a1940d2055dded8cc1c816d4007962ed2518b3a5fa550df512c87636"
+    },
+    {
+      "path": "sec/t05_01/sd_loss_objectives_clip.tex",
+      "sha256": "cd9f3c970743f72459ac3bf27a12c3ee9133b2835985ae74b3675139d02fc73c"
+    },
+    {
+      "path": "sec/t05_01/sd_loss_objectives_siglip.tex",
+      "sha256": "1030e7e57c42f278aada356000fdd6c4c13cac5e7dee393e7fa3e9efc57e4840"
+    },
+    {
+      "path": "sec/t05_01/sd_loss_performance_clip.tex",
+      "sha256": "91ee12ab92b99fda04674ca3673e4418fe65dfe54fba1df8bf7d98990449208f"
+    },
+    {
+      "path": "sec/t05_01/sd_loss_performance_siglip.tex",
+      "sha256": "7f08ee73ed5a06401c1742fc704271580b68ce678209c0f2b6f21909878ccefd"
+    },
+    {
+      "path": "sec/t05_01/se_specialist_loss_objectives_clip.tex",
+      "sha256": "8b7d2aeb882dab339ec00439c66e33b70587516c6dd303a519315fe20b523e59"
+    },
+    {
+      "path": "sec/t05_01/se_specialist_loss_objectives_siglip.tex",
+      "sha256": "ddbc3e4efedf1274140086769c5c4117ca75fc01dce192a9e222a5cfb3f06394"
+    },
+    {
+      "path": "sec/t05_01/se_specialist_loss_performance_clip.tex",
+      "sha256": "65539e19eff61935379529723d7f9172f37418485903991c70bde5ba7d7242ff"
+    },
+    {
+      "path": "sec/t05_01/se_specialist_loss_performance_siglip.tex",
+      "sha256": "aa68d5ef602a78ec2b78f8ab864649204d532fd4e722e3af928c49f946cb8d59"
+    },
+    {
+      "path": "sec/t05_01/sf_standardized_ce.tex",
+      "sha256": "e7f01a37cac28b80307f7bcd54c7e1aa1b0f75d4c4b3cb183967be829960545c"
+    },
+    {
+      "path": "sec/t05_01/sg_original_objective.tex",
+      "sha256": "bde8dfbc05983aac8bf405e78432380f1c55fc3ad93263b6d2d89fb901b8335a"
+    },
+    {
+      "path": "sec/t05_01/sh_alpha_errors.tex",
+      "sha256": "9fffd1ee2927222abf150e4dba03d58a9f8909cc620fd1d613422d66d4fd84ae"
+    },
+    {
+      "path": "sec/t05_01/sh_joint_tolerance.tex",
+      "sha256": "5ece00f892a332783df05396a75ae9d3e78f6c2fac58c85460a3fcc2403e2c1c"
+    },
+    {
+      "path": "sec/t05_01/sh_q0_errors.tex",
+      "sha256": "0715850b6b6be1f2e0b729d91121168d55f5be2f555fec0aa91b7902955fe846"
+    },
+    {
+      "path": "sec/t05_01/si_paired.tex",
+      "sha256": "12596eca1d5c9e99cc4661613b11a21671ae94558a4c520c9a199b36eeadc474"
+    }
+  ]
+}

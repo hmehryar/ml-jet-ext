@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\caption{Validation mean and sample SD across seeds 42, 123, and 2026. Original selected-epoch objective, not a common cross-model loss.}
+\label{tab:t0501-sg-original-objective-1}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrr}
+\toprule
+role & objective & Training loss & Validation loss & Selected epoch & Completed epochs \\
+\midrule
+clip\_joint & CE + PhysMAE (0.5) & 2.5932 $\pm$ 0.1863 & 2.8990 $\pm$ 0.0417 & 66.0 $\pm$ 12.3 & 80 $\pm$ 0 \\
+siglip\_joint & CE + Ord (0.5) & 2.7483 $\pm$ 0.0850 & 2.8047 $\pm$ 0.0665 & 54.0 $\pm$ 27.2 & 80 $\pm$ 0 \\
+clip\_alpha & CE + PhysMAE (1) & 1.4152 $\pm$ 0.0551 & 1.4804 $\pm$ 0.0469 & 48.7 $\pm$ 17.2 & 200 $\pm$ 0 \\
+siglip\_alpha & CE + Ord (0.1) & 1.2872 $\pm$ 0.0472 & 1.4180 $\pm$ 0.2481 & 15.7 $\pm$ 6.5 & 200 $\pm$ 0 \\
+clip\_q0 & CE + PhysMAE (1) & 1.4780 $\pm$ 0.0256 & 1.6020 $\pm$ 0.0780 & 130.3 $\pm$ 45.2 & 200 $\pm$ 0 \\
+siglip\_q0 & CE + Ord (0.1) & 1.2925 $\pm$ 0.0570 & 1.3750 $\pm$ 0.1172 & 123.7 $\pm$ 81.9 & 200 $\pm$ 0 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

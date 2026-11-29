@@ -1,0 +1,31 @@
+\begin{table*}[!tp]
+\centering
+\caption{Full T04-07 multi-head loss comparison, including the five matched T04-06 CE references. Validation accuracy and macro-F1 (\%). PM denotes expected physical MAE; Ord denotes ordinal CDF loss; subscripts are $\lambda$. Entries are means $\pm$ sample SD across seeds 42, 123, and 2026. SigLIP.}
+\label{tab:t0501-sd_loss_performance-siglip}
+\small
+\setlength{\tabcolsep}{3pt}
+\tfit{%
+\begin{tabular}{@{}llllrrrrr@{}}
+\toprule
+Encoder & Strategy & Input & Loss & $\alpha_s$ acc. & $\alpha_s$ F1 & $Q_0$ acc. & $Q_0$ F1 & Joint acc. \\
+\midrule
+SigLIP & S4 & E4 & CE & $40.02\pm1.62$ & $39.55\pm0.81$ & $38.50\pm4.56$ & $36.72\pm3.03$ & $17.50\pm1.73$ \\
+SigLIP & S4 & E4 & PM & $14.29\pm0.00$ & $3.57\pm0.00$ & $20.00\pm0.00$ & $6.67\pm0.00$ & $2.86\pm0.00$ \\
+SigLIP & S4 & E4 & CE+Ord$_{0.1}$ & $42.00\pm1.52$ & $40.31\pm2.27$ & $39.10\pm3.87$ & $37.67\pm3.27$ & $17.52\pm1.58$ \\
+SigLIP & S4 & E4 & CE+Ord$_{0.5}$ & $41.21\pm1.76$ & $40.48\pm1.53$ & $39.12\pm4.00$ & $37.64\pm3.44$ & $17.81\pm2.09$ \\
+SigLIP & S4 & E4 & CE+Ord$_{1.0}$ & $42.38\pm2.31$ & $41.25\pm2.28$ & $39.05\pm4.22$ & $37.41\pm4.37$ & $18.12\pm2.45$ \\
+SigLIP & S4 & E4 & CE+PM$_{0.1}$ & $40.45\pm3.06$ & $39.81\pm2.20$ & $38.31\pm4.85$ & $36.80\pm4.44$ & $17.60\pm1.89$ \\
+SigLIP & S4 & E4 & CE+PM$_{0.5}$ & $41.71\pm0.43$ & $41.03\pm0.21$ & $38.90\pm3.06$ & $38.12\pm2.25$ & $17.81\pm0.79$ \\
+SigLIP & S4 & E4 & CE+PM$_{1.0}$ & $41.00\pm2.93$ & $40.39\pm2.48$ & $38.43\pm4.31$ & $37.97\pm3.83$ & $17.95\pm2.43$ \\
+SigLIP & S4 & E5 & CE & $40.52\pm1.54$ & $39.66\pm1.51$ & $39.02\pm2.33$ & $36.62\pm2.69$ & $17.33\pm1.37$ \\
+SigLIP & S4 & E5 & PM & $14.29\pm0.00$ & $3.57\pm0.00$ & $20.00\pm0.00$ & $6.67\pm0.00$ & $2.86\pm0.00$ \\
+SigLIP & S4 & E5 & CE+Ord$_{0.1}$ & $40.64\pm0.76$ & $39.68\pm0.27$ & $38.52\pm3.44$ & $37.57\pm2.28$ & $17.67\pm1.09$ \\
+SigLIP & S4 & E5 & CE+Ord$_{0.5}$ & $41.12\pm0.27$ & $39.95\pm0.14$ & $39.93\pm0.98$ & $38.56\pm0.73$ & $18.40\pm1.16$ \\
+SigLIP & S4 & E5 & CE+Ord$_{1.0}$ & $41.31\pm1.29$ & $40.34\pm0.98$ & $39.67\pm1.59$ & $37.65\pm1.67$ & $18.02\pm0.99$ \\
+SigLIP & S4 & E5 & CE+PM$_{0.1}$ & $40.93\pm0.70$ & $40.05\pm0.61$ & $38.83\pm2.18$ & $37.84\pm1.87$ & $18.38\pm1.45$ \\
+SigLIP & S4 & E5 & CE+PM$_{0.5}$ & $40.60\pm2.14$ & $40.19\pm1.44$ & $38.64\pm3.38$ & $37.42\pm2.84$ & $18.33\pm1.33$ \\
+SigLIP & S4 & E5 & CE+PM$_{1.0}$ & $40.14\pm1.00$ & $39.75\pm1.17$ & $39.05\pm2.93$ & $38.57\pm2.39$ & $18.12\pm0.83$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

@@ -1,0 +1,19 @@
+\begin{table*}[!tp]
+\centering
+\caption{Selected specialists: accuracy, macro-F1, Top-2/3 and Within-1 (\%), physical MAE and RMSE (dimensionless $\alpha_s$ or GeV for $Q_0$). Entries are means $\pm$ sample SD across seeds 42, 123, and 2026.}
+\label{tab:t0501-sb_specialists}
+\small
+\setlength{\tabcolsep}{3pt}
+\tfit{%
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+System & Acc. & Macro-F1 & Top-2 & Top-3 & Within-1 & MAE & RMSE \\
+\midrule
+CLIP $\alpha_s$ & $44.05\pm2.07$ & $43.18\pm2.22$ & $69.31\pm2.03$ & $86.10\pm0.95$ & $80.98\pm1.77$ & $0.0393\pm0.0025$ & $0.0573\pm0.0030$ \\
+SigLIP $\alpha_s$ & $41.29\pm6.88$ & $40.33\pm6.38$ & $65.50\pm8.74$ & $83.43\pm8.29$ & $78.12\pm9.33$ & $0.0440\pm0.0116$ & $0.0631\pm0.0145$ \\
+CLIP $Q_0$ & $41.45\pm2.39$ & $41.21\pm2.31$ & $68.00\pm2.41$ & $84.26\pm2.28$ & $78.19\pm1.96$ & $0.4380\pm0.0290$ & $0.6357\pm0.0310$ \\
+SigLIP $Q_0$ & $39.36\pm4.30$ & $38.50\pm3.96$ & $66.67\pm4.29$ & $82.45\pm4.11$ & $75.86\pm5.12$ & $0.4777\pm0.0673$ & $0.6865\pm0.0750$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
