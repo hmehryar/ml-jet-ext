@@ -1,0 +1,20 @@
+\begin{table*}[!tp]
+\centering
+\caption{Paired-seed differences relative to CLIP joint (comparator minus reference): classification in percentage points, NLL in nats. Descriptive comparisons, not significance tests. Entries are means $\pm$ sample SD across seeds 42, 123, and 2026.}
+\label{tab:t0501-si_paired}
+\small
+\setlength{\tabcolsep}{3pt}
+\tfit{%
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+System & $\Delta\alpha_s$ acc. & $\Delta\alpha_s$ F1 & $\Delta Q_0$ acc. & $\Delta Q_0$ F1 & $\Delta$ joint acc. & $\Delta$ joint F1 & $\Delta$ NLL \\
+\midrule
+SigLIP joint & $-1.40\pm0.43$ & $-2.04\pm0.47$ & $-0.71\pm1.18$ & $-1.64\pm1.88$ & $-2.36\pm0.94$ & $-3.95\pm1.61$ & $0.0016\pm0.0495$ \\
+CLIP $\alpha_s$ + CLIP $Q_0$ & $1.52\pm1.58$ & $1.19\pm1.70$ & $0.81\pm1.16$ & $1.01\pm1.49$ & $-1.26\pm1.16$ & $-1.31\pm1.00$ & $-0.0318\pm0.0738$ \\
+CLIP $\alpha_s$ + SigLIP $Q_0$ & $1.52\pm1.58$ & $1.19\pm1.70$ & $-1.29\pm6.27$ & $-1.70\pm6.52$ & $-2.55\pm2.95$ & $-3.21\pm3.12$ & $-0.0114\pm0.1313$ \\
+SigLIP $\alpha_s$ + CLIP $Q_0$ & $-1.24\pm7.04$ & $-1.66\pm6.32$ & $0.81\pm1.16$ & $1.01\pm1.49$ & $-3.00\pm2.41$ & $-2.95\pm1.67$ & $0.0647\pm0.2444$ \\
+SigLIP $\alpha_s$ + SigLIP $Q_0$ & $-1.24\pm7.04$ & $-1.66\pm6.32$ & $-1.29\pm6.27$ & $-1.70\pm6.52$ & $-4.19\pm3.40$ & $-4.55\pm3.08$ & $0.0851\pm0.2398$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\caption{Validation mean and sample SD across seeds 42, 123, and 2026. Accuracy and macro-F1 for joint systems.}
+\label{tab:t0501-sa-joint-1}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+system & Alpha Acc. (\%) & Alpha F1 (\%) & Q0 Acc. (\%) & Q0 F1 (\%) & Joint Acc. (\%) & Joint F1 (\%) \\
+\midrule
+CLIP joint & 42.52 $\pm$ 0.52 & 41.99 $\pm$ 0.61 & 40.64 $\pm$ 2.06 & 40.20 $\pm$ 2.62 & 20.76 $\pm$ 1.30 & 19.08 $\pm$ 1.78 \\
+SigLIP joint & 41.12 $\pm$ 0.27 & 39.95 $\pm$ 0.14 & 39.93 $\pm$ 0.98 & 38.56 $\pm$ 0.73 & 18.40 $\pm$ 1.16 & 15.13 $\pm$ 0.83 \\
+CLIP $\alpha_s$ + CLIP Q0 & 44.05 $\pm$ 2.07 & 43.18 $\pm$ 2.22 & 41.45 $\pm$ 2.39 & 41.21 $\pm$ 2.31 & 19.50 $\pm$ 1.92 & 17.77 $\pm$ 2.07 \\
+CLIP $\alpha_s$ + SigLIP Q0 & 44.05 $\pm$ 2.07 & 43.18 $\pm$ 2.22 & 39.36 $\pm$ 4.30 & 38.50 $\pm$ 3.96 & 18.21 $\pm$ 1.68 & 15.87 $\pm$ 1.35 \\
+SigLIP $\alpha_s$ + CLIP Q0 & 41.29 $\pm$ 6.88 & 40.33 $\pm$ 6.38 & 41.45 $\pm$ 2.39 & 41.21 $\pm$ 2.31 & 17.76 $\pm$ 3.26 & 16.12 $\pm$ 2.96 \\
+SigLIP $\alpha_s$ + SigLIP Q0 & 41.29 $\pm$ 6.88 & 40.33 $\pm$ 6.38 & 39.36 $\pm$ 4.30 & 38.50 $\pm$ 3.96 & 16.57 $\pm$ 2.76 & 14.53 $\pm$ 2.21 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

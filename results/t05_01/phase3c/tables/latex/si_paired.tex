@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering
+\caption{Validation mean and sample SD across seeds 42, 123, and 2026. Paired differences relative to CLIP joint; not confidence intervals.}
+\label{tab:t0501-si-paired-1}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrrr}
+\toprule
+system & reference & Alpha Acc. (pp) & Alpha F1 (pp) & Q0 Acc. (pp) & Q0 F1 (pp) & Joint Acc. (pp) & Joint F1 (pp) & Delta NLL \\
+\midrule
+SigLIP joint & CLIP joint & -1.40 $\pm$ 0.43 & -2.04 $\pm$ 0.47 & -0.71 $\pm$ 1.18 & -1.64 $\pm$ 1.88 & -2.36 $\pm$ 0.94 & -3.95 $\pm$ 1.61 & 0.0016 $\pm$ 0.0495 \\
+CLIP $\alpha_s$ + CLIP Q0 & CLIP joint & 1.52 $\pm$ 1.58 & 1.19 $\pm$ 1.70 & 0.81 $\pm$ 1.16 & 1.01 $\pm$ 1.49 & -1.26 $\pm$ 1.16 & -1.31 $\pm$ 1.00 & -0.0318 $\pm$ 0.0738 \\
+CLIP $\alpha_s$ + SigLIP Q0 & CLIP joint & 1.52 $\pm$ 1.58 & 1.19 $\pm$ 1.70 & -1.29 $\pm$ 6.27 & -1.70 $\pm$ 6.52 & -2.55 $\pm$ 2.95 & -3.21 $\pm$ 3.12 & -0.0114 $\pm$ 0.1313 \\
+SigLIP $\alpha_s$ + CLIP Q0 & CLIP joint & -1.24 $\pm$ 7.04 & -1.66 $\pm$ 6.32 & 0.81 $\pm$ 1.16 & 1.01 $\pm$ 1.49 & -3.00 $\pm$ 2.41 & -2.95 $\pm$ 1.67 & 0.0647 $\pm$ 0.2444 \\
+SigLIP $\alpha_s$ + SigLIP Q0 & CLIP joint & -1.24 $\pm$ 7.04 & -1.66 $\pm$ 6.32 & -1.29 $\pm$ 6.27 & -1.70 $\pm$ 6.52 & -4.19 $\pm$ 3.40 & -4.55 $\pm$ 3.08 & 0.0851 $\pm$ 0.2398 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

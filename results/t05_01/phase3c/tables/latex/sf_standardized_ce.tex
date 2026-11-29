@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering
+\caption{Validation mean and sample SD across seeds 42, 123, and 2026. Standardized validation losses in nats; missing entries are not applicable.}
+\label{tab:t0501-sf-standardized-ce-1}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrr}
+\toprule
+kind & system & Alpha CE & Q0 CE & Joint NLL \\
+\midrule
+joint\_system & CLIP joint & 1.3463 $\pm$ 0.0168 & 1.3367 $\pm$ 0.0239 & 2.6830 $\pm$ 0.0294 \\
+joint\_system & SigLIP joint & 1.3452 $\pm$ 0.0220 & 1.3394 $\pm$ 0.0432 & 2.6846 $\pm$ 0.0613 \\
+joint\_system & CLIP $\alpha_s$ + CLIP Q0 & 1.3116 $\pm$ 0.0425 & 1.3397 $\pm$ 0.0672 & 2.6512 $\pm$ 0.1025 \\
+joint\_system & CLIP $\alpha_s$ + SigLIP Q0 & 1.3116 $\pm$ 0.0425 & 1.3600 $\pm$ 0.1152 & 2.6716 $\pm$ 0.1158 \\
+joint\_system & SigLIP $\alpha_s$ + CLIP Q0 & 1.4081 $\pm$ 0.2455 & 1.3397 $\pm$ 0.0672 & 2.7477 $\pm$ 0.2426 \\
+joint\_system & SigLIP $\alpha_s$ + SigLIP Q0 & 1.4081 $\pm$ 0.2455 & 1.3600 $\pm$ 0.1152 & 2.7681 $\pm$ 0.2185 \\
+specialist & clip\_alpha & 1.3116 $\pm$ 0.0425 & -- & -- \\
+specialist & clip\_q0 & -- & 1.3397 $\pm$ 0.0672 & -- \\
+specialist & siglip\_alpha & 1.4081 $\pm$ 0.2455 & -- & -- \\
+specialist & siglip\_q0 & -- & 1.3600 $\pm$ 0.1152 & -- \\
+\bottomrule
+\end{tabular}}
+\end{table*}

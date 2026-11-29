@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "comparisons": {
+    "per_seed": 522,
+    "summary": 348,
+    "sample_fields": 176400,
+    "confusion_matrices": 18
+  },
+  "max_absolute_difference": {
+    "per_seed": 0.0,
+    "summary": 0.0,
+    "sample_fields": 0.0
+  },
+  "tolerance": 1e-10,
+  "failures": 0
+}

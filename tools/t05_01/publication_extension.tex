@@ -1,0 +1,174 @@
+% Additive extension; all pre-existing supplementary labels and counters are retained.
+\clearpage
+\raggedbottom
+% Local formatting for full-width supplementary results (after all original floats).
+\setlength{\intextsep}{8pt}
+\setlength{\textfloatsep}{8pt}
+\setlength{\dbltextfloatsep}{10pt}
+\setlength{\dblfloatsep}{10pt}
+\newsavebox{\tfitbox}
+\newcommand{\tfit}[1]{\sbox{\tfitbox}{#1}\ifdim\wd\tfitbox>\textwidth\resizebox{\textwidth}{!}{\usebox{\tfitbox}}\else\usebox{\tfitbox}\fi}
+\section{Extended Validation Metrics and Ablation Results}
+\label{sec:t0501-extension}
+
+This section extends the compact results in Tables~\ref{tab:aggregated_validation_results}, \ref{tab:single_head_validation_results}, and \ref{tab:t04_06_full_moment_ablation}, and the controlled comparison in Sec.~\ref{sec:supp_t04_06_moment_ablation}. We retain the original checkpoints and validation partition; no model training or held-out test inference is performed for this extension. The complete configuration-level tables below provide the marginal macro-F1 and objective losses underlying the abbreviated comparisons. The original ViT studies remain separate because their protocol variants are not matched random seeds.
+
+\subsection{Metric Definitions and Verification}
+\label{sec:t0501-metrics}
+
+Each seed is evaluated on 1,400 aggregates. The class sets for $\alpha_s$ and $Q_0$ have seven and five values, respectively, and joint classes use their 35-element Cartesian product. For a class $c$ with true positives $TP_c$, false positives $FP_c$, and false negatives $FN_c$, we compute
+\begin{equation}
+\begin{aligned}
+F_{1,c}&=\frac{2TP_c}{2TP_c+FP_c+FN_c},\\
+F_{1,\mathrm{macro}}&=\frac{1}{C}\sum_{c=1}^{C}F_{1,c}.
+\end{aligned}
+\end{equation}
+Undefined precision, recall, and F1 are set to zero using the explicit class set. The validation supports are equal within each task (200, 280, and 40 per marginal or joint class, respectively); consequently weighted F1 equals macro-F1, and micro-F1 equals accuracy for these single-label tasks. Means and sample standard deviations are computed over seeds 42, 123, and 2026, rather than over pooled predictions. The SDs are descriptive, not confidence intervals.
+
+Historical multi-head models are selected at the earliest epoch maximizing validation joint accuracy; single-head models use the earliest maximum task macro-F1. The 321 included CLIP/SigLIP histories cover 107 complete three-seed configurations and 37,200 epochs. Recovery reproduced the 40 T04-06 configuration summaries (240 comparisons, maximum absolute difference $1.42\times10^{-14}$ percentage points); 126 cross-checks across the 18 selected T04-11 checkpoints agreed exactly. Cached BF16 logits for these checkpoints additionally enable exact joint macro-F1 and per-class metrics. Historical joint F1 is not available in the epoch logs and is not imputed. The complete per-run, per-class and epoch-level records are retained in the evaluation artifacts.
+
+\subsection{Complete Strategy and Moment Ablation}
+\label{sec:t0501-moment}
+
+Tables~\ref{tab:t0501-sc_strategy_performance-clip}--\ref{tab:t0501-sc_strategy_objectives-siglip} extend the original S1--S4 comparison with marginal macro-F1 and original objective values at the selected epoch. All 40 configurations use cross-entropy. Fig.~\ref{fig:t0501-moments} complements Fig.~\ref{fig:supp_t04_06_all_strategies} by showing the marginal macro-F1 curves alongside joint accuracy. The optimal moment count remains dependent on the architecture, strategy, and target metric. In particular, the best mean joint accuracy for CLIP S4 is attained at E3, whereas its highest mean $Q_0$ accuracy is attained at E4; optimizing one target need not optimize the other.
+
+\input{sec/t05_01/sc_strategy_performance_clip}
+\input{sec/t05_01/sc_strategy_performance_siglip}
+\input{sec/t05_01/sc_strategy_objectives_clip}
+\input{sec/t05_01/sc_strategy_objectives_siglip}
+\begin{figure*}[!tp]
+\centering
+\includegraphics[width=.98\textwidth]{figures/t05_01/moment_ablation.pdf}
+\caption{Cumulative moment ablation under CE for CLIP (top) and SigLIP (bottom). E$k$ contains $M_1$--$M_k$. Marginal macro-F1 and joint accuracy are shown as three-seed means with sample SD error bars.}
+\label{fig:t0501-moments}
+\end{figure*}
+
+\subsection{Multi-Head Physics-Aware Loss Ablation}
+\label{sec:t0501-loss}
+
+Tables~\ref{tab:t0501-sd_loss_performance-clip}--\ref{tab:t0501-sd_loss_objectives-siglip} report the full evaluated loss matrix: five encoder/strategy/moment settings, each with seven alternative objectives and its corresponding CE reference from T04-06. The 105 loss-treatment runs and 15 reused CE reference runs constitute 40 conditions with three seeds; the references are not additional independent runs. PM denotes expected physical MAE and Ord denotes ordinal CDF loss, using the notation of the main manuscript. The hybrid objective weights are $\lambda\in\{0.1,0.5,1.0\}$.
+
+For CLIP S4/E3, CE+PM$_{0.5}$ improves mean joint accuracy from $19.40\%$ to $20.76\%$, whereas CE+PM$_{1.0}$ attains higher marginal macro-F1 ($42.76\%$ and $41.78\%$ for $\alpha_s$ and $Q_0$). Standalone PM in this setting attains $2.86\%$ joint accuracy and marginal F1 scores of $3.57\%$ and $6.67\%$, consistent with single-class collapse. Thus the observed benefit is associated with retaining classification supervision in the hybrid objective; these data do not establish a universal limitation of physical-MAE optimization. Original objective values across different formulations are not directly comparable, since their terms and weights differ.
+
+\input{sec/t05_01/sd_loss_performance_clip}
+\input{sec/t05_01/sd_loss_performance_siglip}
+\input{sec/t05_01/sd_loss_objectives_clip}
+\input{sec/t05_01/sd_loss_objectives_siglip}
+\begin{figure*}[!tp]
+\centering
+\includegraphics[width=.94\textwidth]{figures/t05_01/multihead_loss_ablation.pdf}
+\caption{Multi-head loss ablation over all five selected encoder/moment settings. PM denotes standalone physical MAE. O and P denote CE+Ord and CE+PM, respectively; the appended numbers are $\lambda$. Error bars are sample SD across the three seeds. CE reference runs come from the matched T04-06 setting.}
+\label{fig:t0501-multi-loss}
+\end{figure*}
+
+\subsection{Independent Specialist Loss Ablation}
+\label{sec:t0501-specialists}
+
+Tables~\ref{tab:t0501-se_specialist_loss_performance-clip}--\ref{tab:t0501-se_specialist_loss_objectives-siglip} provide all 32 specialist configurations. The twelve CE baseline runs use the default cross-entropy criterion and continue the 80-epoch baseline to 200 epochs; the 84 alternative-objective runs are freshly initialized. Comparisons against the baseline therefore also involve an execution-protocol difference. The selected CLIP $\alpha_s$ specialist (CE+PM$_{1.0}$) yields $43.18\pm2.22\%$ macro-F1, while CE+Ord$_{0.5}$ reaches a slightly higher mean accuracy ($44.17\%$ versus $44.05\%$). This illustrates why accuracy and macro-F1 need not select identical configurations.
+
+\input{sec/t05_01/se_specialist_loss_performance_clip}
+\input{sec/t05_01/se_specialist_loss_performance_siglip}
+\input{sec/t05_01/se_specialist_loss_objectives_clip}
+\input{sec/t05_01/se_specialist_loss_objectives_siglip}
+\begin{figure*}[!tp]
+\centering
+\includegraphics[width=.98\textwidth]{figures/t05_01/specialist_loss_ablation.pdf}
+\caption{Single-head objective ablation for the four encoder--task pairs. Accuracy and macro-F1 are three-seed means; error bars indicate sample SD. Labels and weights follow Fig.~\ref{fig:t0501-multi-loss}.}
+\label{fig:t0501-specialist-loss}
+\end{figure*}
+
+\subsection{Joint Classification, Specialist Composition, and Losses}
+\label{sec:t0501-joint}
+
+Tables~\ref{tab:t0501-sa_joint} and \ref{tab:t0501-sb_specialists} extend the original selected-system comparison with exact macro-F1. CLIP joint reaches $20.76\pm1.30\%$ joint accuracy and $19.08\pm1.78\%$ joint macro-F1. Combining the two independently trained CLIP experts improves marginal F1 (from $41.99\%$ to $43.18\%$ for $\alpha_s$, and from $40.20\%$ to $41.21\%$ for $Q_0$), yet reduces joint accuracy and joint F1. The improvement in marginal performance alone does not ensure simultaneous correctness. Fig.~\ref{fig:t0501-marginal} shows only the four distinct marginal predictors for each parameter to avoid duplicating reused experts.
+
+For a head with logits $z$ and true label $y$, the standardized cross-entropy is $-\log\operatorname{softmax}(z)_y$, averaged over validation samples. The standardized joint NLL is the sum of marginal CEs (equivalently, the negative log-likelihood of the product of the two softmax distributions). This score does not establish calibration or model a separate learned joint posterior. Table~\ref{tab:t0501-sf_standardized_ce} reports CE/NLL in nats for the selected systems and specialists. The CLIP--CLIP composition has the lowest mean joint NLL ($2.6512\pm0.1025$) despite lower joint Top-1 accuracy than CLIP joint ($2.6830\pm0.0294$ NLL). The original optimized losses in Table~\ref{tab:t0501-sg_original_objective} are kept separate from these standardized losses.
+
+\input{sec/t05_01/sa_joint}
+\input{sec/t05_01/sb_specialists}
+\input{sec/t05_01/sf_standardized_ce}
+\input{sec/t05_01/sg_original_objective}
+\begin{figure*}[!tp]
+\centering
+\includegraphics[width=.94\textwidth]{figures/t05_01/joint_accuracy_f1.pdf}
+\caption{Joint Top-1 accuracy and macro-F1 for the two jointly trained and four composed systems. For compositions, the first encoder provides $\alpha_s$ and the second provides $Q_0$. Error bars are sample SD across seeds.}
+\label{fig:t0501-joint-f1}
+\end{figure*}
+\begin{figure*}[!tp]
+\centering
+\includegraphics[width=.94\textwidth]{figures/t05_01/marginal_accuracy_f1.pdf}
+\caption{Marginal accuracy and macro-F1 for distinct joint and specialist predictors. Error bars show sample SD across seeds.}
+\label{fig:t0501-marginal}
+\end{figure*}
+\begin{figure*}[!tp]
+\centering
+\includegraphics[width=.94\textwidth]{figures/t05_01/standardized_losses.pdf}
+\caption{Standardized joint NLL and marginal CE. CJ and SJ denote CLIP joint and SigLIP joint; C+C, C+S, S+C, and S+S denote the four compositions in $\alpha_s$/$Q_0$ order. Error bars are sample SD across seeds.}
+\label{fig:t0501-standardized}
+\end{figure*}
+
+\subsection{Ranked Predictions, Physical Errors, and Paired Differences}
+\label{sec:t0501-errors}
+
+Tables~\ref{tab:t0501-sh_joint_tolerance}--\ref{tab:t0501-sh_q0_errors} expand the ranking and ordinal errors in Sec.~\ref{sec:supp_t04_11}. Top-$k$ uses the stable descending order of the sums of marginal logits. Within-$k$ requires both absolute class-index errors to be at most $k$. Physical MAE and RMSE are computed on the ordered parameter values; their normalized counterparts divide by the parameter range (0.30 for $\alpha_s$ and 2 GeV for $Q_0$). In the uniformly spaced class grids, physical errors correspond to class-index errors scaled by 0.05 and 0.5 GeV, respectively. The complete table includes the previously abbreviated Top-2 and Within-2 results.
+
+Table~\ref{tab:t0501-si_paired} and Fig.~\ref{fig:t0501-paired} report matched-seed differences, using CLIP joint as the reference. The CLIP--CLIP composition changes joint accuracy by $-1.26\pm1.16$ percentage points and joint macro-F1 by $-1.31\pm1.00$ percentage points while changing joint NLL by $-0.0318\pm0.0738$ nats. With only three seeds, these comparisons are descriptive and do not constitute a formal significance test.
+
+\input{sec/t05_01/sh_joint_tolerance}
+\input{sec/t05_01/sh_alpha_errors}
+\input{sec/t05_01/sh_q0_errors}
+\input{sec/t05_01/si_paired}
+\begin{figure*}[!tp]
+\centering
+\includegraphics[width=.94\textwidth]{figures/t05_01/paired_differences.pdf}
+\caption{Paired differences relative to CLIP joint. Points and error bars denote mean and sample SD of three seed-wise differences. Negative NLL differences indicate lower loss; positive classification differences indicate higher scores.}
+\label{fig:t0501-paired}
+\end{figure*}
+
+\subsection{Training Dynamics}
+\label{sec:t0501-dynamics}
+
+Figs.~\ref{fig:t0501-curves-joint}--\ref{fig:t0501-curves-q0} show the complete training and validation objective histories of the six selected trained models. These curves use each model's own loss formulation and training budget, so absolute loss magnitudes across panels are not directly comparable. The selected SigLIP $\alpha_s$ specialist exhibits a pronounced increase in validation loss after the early portion of training despite decreasing training loss, consistent with overfitting for that configuration. The selected epoch is determined by classification performance, not by the minimum validation loss. This motivates distinguishing training duration from checkpoint selection in comparisons of continued training.
+
+% Preserve the original vector curves at near-native size for readable axes.
+\newcommand{\tcurve}[2]{\begin{minipage}[t]{.74\textwidth}\centering\includegraphics[width=\linewidth]{figures/t05_01/curve_#1.pdf}\\[-1pt]{\small #2}\end{minipage}}
+\begin{figure*}[!tp]
+\centering
+\tcurve{clip_joint}{(a) CLIP joint}\\[3pt]
+\tcurve{siglip_joint}{(b) SigLIP joint}
+\caption{Original objective histories for the jointly trained models (80 epochs). Curves show means and sample SD bands across three seeds. Each panel uses the model's respective loss formulation and scale.}
+\label{fig:t0501-curves-joint}
+\end{figure*}
+\begin{figure*}[!tp]
+\centering
+\tcurve{clip_alpha}{(a) CLIP $\alpha_s$}\\[3pt]
+\tcurve{siglip_alpha}{(b) SigLIP $\alpha_s$}
+\caption{Original objective histories for the $\alpha_s$ specialists (200 epochs). Curves show means and sample SD bands across three seeds; loss formulations and scales differ between panels.}
+\label{fig:t0501-curves-alpha}
+\end{figure*}
+\begin{figure*}[!tp]
+\centering
+\tcurve{clip_q0}{(a) CLIP $Q_0$}\\[3pt]
+\tcurve{siglip_q0}{(b) SigLIP $Q_0$}
+\caption{Original objective histories for the $Q_0$ specialists (200 epochs). Curves show means and sample SD bands across three seeds; loss formulations and scales differ between panels.}
+\label{fig:t0501-curves-q0}
+\end{figure*}
+
+\subsection{Class-Specific Classification Performance}
+\label{sec:t0501-class}
+
+Figs.~\ref{fig:t0501-heatmap} and \ref{fig:t0501-class-f1} complement the existing confusion and class-conditional probability analyses by reporting per-class F1 rather than accuracy or mean probabilities. Joint F1 is heterogeneous across the 35 configurations. In particular, the configuration $(\alpha_s,Q_0)=(0.45,2.0\,\mathrm{GeV})$ achieves $99.58\pm0.73\%$ F1 with CLIP joint; the corresponding means exceed $92\%$ in all six systems. Several intermediate marginal parameter values exhibit lower class F1 than the extremes. These observations characterize the validation predictions; they do not establish a physical mechanism for the differences. The full 306-row mean/SD class-level precision, recall, F1 and support table is retained in the evaluation archive rather than reproduced in a separate set of detailed tables.
+
+\begin{figure*}[!tp]
+\centering
+\includegraphics[width=.96\textwidth]{figures/t05_01/joint_f1_heatmaps.pdf}
+\caption{Mean per-configuration joint F1 across three seeds. The six systems share the same 0--100\% color scale. Each cell corresponds to 40 validation aggregates per seed; displayed values are rounded to integer percentages. Compositions list the $\alpha_s$ and $Q_0$ encoders in that order.}
+\label{fig:t0501-heatmap}
+\end{figure*}
+\begin{figure*}[!tp]
+\centering
+\includegraphics[width=.86\textwidth]{figures/t05_01/marginal_f1.pdf}
+\caption{Per-class marginal F1 for each of the four distinct predictors per parameter. Points are three-seed means and error bars are sample SD.}
+\label{fig:t0501-class-f1}
+\end{figure*}
+\clearpage

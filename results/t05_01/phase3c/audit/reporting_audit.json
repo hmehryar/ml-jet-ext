@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "input_artifacts": 51,
+  "historical_comparisons": 240,
+  "historical_max_difference": 1.4210854715202004e-14,
+  "cross_phase_comparisons": 126,
+  "tables": {
+    "sa_joint": 6,
+    "sb_specialists": 4,
+    "sc_strategy_performance": 40,
+    "sc_strategy_objectives": 40,
+    "sd_loss_performance": 40,
+    "sd_loss_objectives": 40,
+    "se_specialist_loss_performance": 32,
+    "se_specialist_loss_objectives": 32,
+    "sf_standardized_ce": 10,
+    "sg_original_objective": 6,
+    "sh_joint_tolerance": 6,
+    "sh_alpha_errors": 6,
+    "sh_q0_errors": 6,
+    "si_paired": 5,
+    "sj_per_class": 306
+  },
+  "figure_pairs": 30,
+  "scope": "validation only",
+  "limitations": [
+    "historical joint F1 unavailable outside selected cached systems",
+    "table numbering and layout require manuscript integration review"
+  ]
+}

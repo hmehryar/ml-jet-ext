@@ -1,0 +1,31 @@
+\begin{table*}[!tp]
+\centering
+\caption{Original multi-head training and validation objectives at selected checkpoints. Different objective formulations are not directly comparable. Entries are means $\pm$ sample SD across seeds 42, 123, and 2026. SigLIP.}
+\label{tab:t0501-sd_loss_objectives-siglip}
+\small
+\setlength{\tabcolsep}{3pt}
+\tfit{%
+\begin{tabular}{@{}llllrrr@{}}
+\toprule
+Encoder & Strategy & Input & Loss & Train loss & Val. loss & Selected epoch \\
+\midrule
+SigLIP & S4 & E4 & CE & $2.1726\pm0.7984$ & $3.5505\pm1.5572$ & $67.7\pm15.5$ \\
+SigLIP & S4 & E4 & PM & $0.5877\pm0.0023$ & $0.5857\pm0.0000$ & $1.0\pm0.0$ \\
+SigLIP & S4 & E4 & CE+Ord$_{0.1}$ & $2.6634\pm0.1038$ & $2.6965\pm0.1201$ & $62.0\pm30.3$ \\
+SigLIP & S4 & E4 & CE+Ord$_{0.5}$ & $2.5862\pm0.2777$ & $2.9289\pm0.3096$ & $61.7\pm26.7$ \\
+SigLIP & S4 & E4 & CE+Ord$_{1.0}$ & $2.7777\pm0.1533$ & $2.9431\pm0.1946$ & $63.0\pm27.7$ \\
+SigLIP & S4 & E4 & CE+PM$_{0.1}$ & $2.4398\pm0.3985$ & $3.0126\pm0.5936$ & $61.7\pm19.9$ \\
+SigLIP & S4 & E4 & CE+PM$_{0.5}$ & $2.7855\pm0.2135$ & $2.9886\pm0.1403$ & $60.0\pm20.1$ \\
+SigLIP & S4 & E4 & CE+PM$_{1.0}$ & $2.7203\pm0.6326$ & $3.5516\pm0.8179$ & $69.0\pm12.5$ \\
+SigLIP & S4 & E5 & CE & $2.5984\pm0.0911$ & $2.7047\pm0.0972$ & $59.0\pm28.2$ \\
+SigLIP & S4 & E5 & PM & $0.5883\pm0.0035$ & $0.5857\pm0.0000$ & $1.0\pm0.0$ \\
+SigLIP & S4 & E5 & CE+Ord$_{0.1}$ & $2.6439\pm0.0721$ & $2.7109\pm0.0745$ & $59.7\pm31.8$ \\
+SigLIP & S4 & E5 & CE+Ord$_{0.5}$ & $2.7483\pm0.0850$ & $2.8047\pm0.0665$ & $54.0\pm27.2$ \\
+SigLIP & S4 & E5 & CE+Ord$_{1.0}$ & $2.8188\pm0.0819$ & $2.9572\pm0.0910$ & $53.3\pm25.6$ \\
+SigLIP & S4 & E5 & CE+PM$_{0.1}$ & $2.5786\pm0.1328$ & $2.7728\pm0.0856$ & $56.3\pm22.9$ \\
+SigLIP & S4 & E5 & CE+PM$_{0.5}$ & $2.6747\pm0.2329$ & $3.0635\pm0.2699$ & $60.0\pm26.0$ \\
+SigLIP & S4 & E5 & CE+PM$_{1.0}$ & $2.9045\pm0.2318$ & $3.2786\pm0.2200$ & $60.3\pm26.3$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

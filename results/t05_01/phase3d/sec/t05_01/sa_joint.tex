@@ -1,0 +1,21 @@
+\begin{table*}[!tp]
+\centering
+\caption{Extended classification results for the six T04-11 systems (\%). Compositions reuse the same marginal specialist predictions. Entries are means $\pm$ sample SD across seeds 42, 123, and 2026.}
+\label{tab:t0501-sa_joint}
+\small
+\setlength{\tabcolsep}{3pt}
+\tfit{%
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+System & $\alpha_s$ acc. & $\alpha_s$ F1 & $Q_0$ acc. & $Q_0$ F1 & Joint acc. & Joint F1 \\
+\midrule
+CLIP joint & $42.52\pm0.52$ & $41.99\pm0.61$ & $40.64\pm2.06$ & $40.20\pm2.62$ & $20.76\pm1.30$ & $19.08\pm1.78$ \\
+SigLIP joint & $41.12\pm0.27$ & $39.95\pm0.14$ & $39.93\pm0.98$ & $38.56\pm0.73$ & $18.40\pm1.16$ & $15.13\pm0.83$ \\
+CLIP $\alpha_s$ + CLIP $Q_0$ & $44.05\pm2.07$ & $43.18\pm2.22$ & $41.45\pm2.39$ & $41.21\pm2.31$ & $19.50\pm1.92$ & $17.77\pm2.07$ \\
+CLIP $\alpha_s$ + SigLIP $Q_0$ & $44.05\pm2.07$ & $43.18\pm2.22$ & $39.36\pm4.30$ & $38.50\pm3.96$ & $18.21\pm1.68$ & $15.87\pm1.35$ \\
+SigLIP $\alpha_s$ + CLIP $Q_0$ & $41.29\pm6.88$ & $40.33\pm6.38$ & $41.45\pm2.39$ & $41.21\pm2.31$ & $17.76\pm3.26$ & $16.12\pm2.96$ \\
+SigLIP $\alpha_s$ + SigLIP $Q_0$ & $41.29\pm6.88$ & $40.33\pm6.38$ & $39.36\pm4.30$ & $38.50\pm3.96$ & $16.57\pm2.76$ & $14.53\pm2.21$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

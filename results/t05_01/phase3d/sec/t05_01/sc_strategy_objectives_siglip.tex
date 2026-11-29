@@ -1,0 +1,35 @@
+\begin{table*}[!tp]
+\centering
+\caption{T04-06 original objective at each joint-accuracy-selected checkpoint (80 epochs per run). Entries are means $\pm$ sample SD across seeds 42, 123, and 2026. SigLIP.}
+\label{tab:t0501-sc_strategy_objectives-siglip}
+\small
+\setlength{\tabcolsep}{3pt}
+\tfit{%
+\begin{tabular}{@{}lllrrr@{}}
+\toprule
+Encoder & Strategy & Input & Train loss & Val. loss & Selected epoch \\
+\midrule
+SigLIP & S1 & E1 & $3.3389\pm0.0281$ & $3.3865\pm0.0311$ & $56.7\pm7.6$ \\
+SigLIP & S1 & E2 & $3.2676\pm0.0882$ & $3.3100\pm0.0851$ & $55.7\pm25.8$ \\
+SigLIP & S1 & E3 & $3.2741\pm0.0337$ & $3.3253\pm0.0371$ & $60.7\pm3.2$ \\
+SigLIP & S1 & E4 & $3.2271\pm0.0329$ & $3.2829\pm0.0314$ & $66.0\pm14.1$ \\
+SigLIP & S1 & E5 & $3.2920\pm0.0844$ & $3.3358\pm0.0536$ & $53.0\pm30.4$ \\
+SigLIP & S2 & E1 & $2.8791\pm0.2088$ & $3.1446\pm0.1339$ & $5.3\pm1.2$ \\
+SigLIP & S2 & E2 & $2.6850\pm0.1548$ & $3.1017\pm0.1186$ & $5.7\pm0.6$ \\
+SigLIP & S2 & E3 & $2.8027\pm0.0663$ & $3.0760\pm0.0602$ & $5.3\pm0.6$ \\
+SigLIP & S2 & E4 & $2.9490\pm0.0758$ & $3.0058\pm0.0263$ & $3.7\pm0.6$ \\
+SigLIP & S2 & E5 & $2.6972\pm0.2042$ & $3.1677\pm0.1072$ & $5.3\pm1.2$ \\
+SigLIP & S3 & E1 & $1.0854\pm1.7573$ & $12.7895\pm8.6974$ & $18.3\pm7.1$ \\
+SigLIP & S3 & E2 & $0.4637\pm0.7837$ & $14.1895\pm9.3568$ & $26.7\pm4.2$ \\
+SigLIP & S3 & E3 & $1.6792\pm1.4644$ & $12.8935\pm16.6882$ & $31.3\pm35.3$ \\
+SigLIP & S3 & E4 & $2.4886\pm0.2305$ & $2.9764\pm0.0884$ & $12.3\pm1.5$ \\
+SigLIP & S3 & E5 & $2.3125\pm0.6430$ & $3.4504\pm0.9961$ & $10.7\pm1.5$ \\
+SigLIP & S4 & E1 & $3.0331\pm0.0191$ & $3.0227\pm0.0108$ & $64.0\pm18.7$ \\
+SigLIP & S4 & E2 & $2.9084\pm0.0706$ & $2.8694\pm0.1427$ & $73.3\pm5.0$ \\
+SigLIP & S4 & E3 & $2.7489\pm0.2775$ & $2.7788\pm0.2547$ & $67.0\pm9.5$ \\
+SigLIP & S4 & E4 & $2.1726\pm0.7984$ & $3.5505\pm1.5572$ & $67.7\pm15.5$ \\
+SigLIP & S4 & E5 & $2.5984\pm0.0911$ & $2.7047\pm0.0972$ & $59.0\pm28.2$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

@@ -1,0 +1,21 @@
+\begin{table*}[!tp]
+\centering
+\caption{Error magnitudes for $Q_0$. Class-step errors are in index units, physical errors in GeV, normalized errors divide by the physical range (0.30 for $\alpha_s$, 2 GeV for $Q_0$). Entries are means $\pm$ sample SD across seeds 42, 123, and 2026.}
+\label{tab:t0501-sh_q0_errors}
+\small
+\setlength{\tabcolsep}{3pt}
+\tfit{%
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+System & Step MAE & Step RMSE & Phys. MAE & Phys. RMSE & Norm. MAE & Norm. RMSE \\
+\midrule
+CLIP joint & $0.8871\pm0.0659$ & $1.2857\pm0.0789$ & $0.4436\pm0.0330$ & $0.6428\pm0.0394$ & $0.2218\pm0.0165$ & $0.3214\pm0.0197$ \\
+SigLIP joint & $0.9576\pm0.0623$ & $1.3828\pm0.0834$ & $0.4788\pm0.0312$ & $0.6914\pm0.0417$ & $0.2394\pm0.0156$ & $0.3457\pm0.0209$ \\
+CLIP $\alpha_s$ + CLIP $Q_0$ & $0.8760\pm0.0580$ & $1.2713\pm0.0621$ & $0.4380\pm0.0290$ & $0.6357\pm0.0310$ & $0.2190\pm0.0145$ & $0.3178\pm0.0155$ \\
+CLIP $\alpha_s$ + SigLIP $Q_0$ & $0.9555\pm0.1347$ & $1.3730\pm0.1501$ & $0.4777\pm0.0673$ & $0.6865\pm0.0750$ & $0.2389\pm0.0337$ & $0.3433\pm0.0375$ \\
+SigLIP $\alpha_s$ + CLIP $Q_0$ & $0.8760\pm0.0580$ & $1.2713\pm0.0621$ & $0.4380\pm0.0290$ & $0.6357\pm0.0310$ & $0.2190\pm0.0145$ & $0.3178\pm0.0155$ \\
+SigLIP $\alpha_s$ + SigLIP $Q_0$ & $0.9555\pm0.1347$ & $1.3730\pm0.1501$ & $0.4777\pm0.0673$ & $0.6865\pm0.0750$ & $0.2389\pm0.0337$ & $0.3433\pm0.0375$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

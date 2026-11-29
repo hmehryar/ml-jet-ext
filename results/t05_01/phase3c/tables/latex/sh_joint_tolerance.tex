@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\caption{Validation mean and sample SD across seeds 42, 123, and 2026. Joint ranking and ordinal tolerance.}
+\label{tab:t0501-sh-joint-tolerance-1}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+system & Top-1 (\%) & Top-2 (\%) & Top-3 (\%) & Top-5 (\%) & Within-1 (\%) & Within-2 (\%) \\
+\midrule
+CLIP joint & 20.76 $\pm$ 1.30 & 33.10 $\pm$ 1.65 & 43.45 $\pm$ 2.84 & 58.21 $\pm$ 1.57 & 66.10 $\pm$ 3.89 & 90.74 $\pm$ 1.98 \\
+SigLIP joint & 18.40 $\pm$ 1.16 & 29.60 $\pm$ 1.86 & 39.86 $\pm$ 2.57 & 55.71 $\pm$ 2.98 & 60.45 $\pm$ 3.68 & 88.07 $\pm$ 2.36 \\
+CLIP $\alpha_s$ + CLIP Q0 & 19.50 $\pm$ 1.92 & 31.81 $\pm$ 2.67 & 42.52 $\pm$ 3.23 & 58.50 $\pm$ 3.35 & 64.43 $\pm$ 2.97 & 91.02 $\pm$ 2.14 \\
+CLIP $\alpha_s$ + SigLIP Q0 & 18.21 $\pm$ 1.68 & 31.10 $\pm$ 2.63 & 41.36 $\pm$ 3.72 & 56.40 $\pm$ 4.43 & 62.02 $\pm$ 3.63 & 88.14 $\pm$ 2.97 \\
+SigLIP $\alpha_s$ + CLIP Q0 & 17.76 $\pm$ 3.26 & 29.69 $\pm$ 4.80 & 39.02 $\pm$ 5.61 & 54.71 $\pm$ 6.07 & 61.40 $\pm$ 7.73 & 88.17 $\pm$ 5.39 \\
+SigLIP $\alpha_s$ + SigLIP Q0 & 16.57 $\pm$ 2.76 & 28.50 $\pm$ 5.34 & 38.05 $\pm$ 5.41 & 53.71 $\pm$ 5.91 & 59.33 $\pm$ 6.00 & 85.38 $\pm$ 5.08 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
