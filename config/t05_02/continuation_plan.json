@@ -1,0 +1,205 @@
+{
+  "arms": [
+    "exact",
+    "restart25"
+  ],
+  "base": "9e26b401ad6bf8843552506ddaef347b91f93b08",
+  "evaluation": [
+    "val"
+  ],
+  "historical_commit": "70d2a7b3c239adad334251b27cf1d4b04e51e3dd",
+  "issue": 35,
+  "milestones": [
+    120,
+    160,
+    200
+  ],
+  "parents": {
+    "123": {
+      "best_epoch": 52,
+      "best_sha256": "051f545b064988144283b4d2e66125427fa4aaa8517ff4c0e3fdea035e98ed05",
+      "config": {
+        "batch_size": 8,
+        "checkpoint": "openai/clip-vit-base-patch16",
+        "checkpoint_revision": "2b0c5c9c317211fae649651224fe64fb56a4cd1d",
+        "dataset_root": "/rs/rs_grp_mljet/ml-jet-ext/pTHat50-250_eCM5020_c0005_pT90-110_R0p4_agg500_m1-5_normalized",
+        "epochs": 80,
+        "fold": null,
+        "gpu_profile": "a100_mig_1g_10gb",
+        "gradient_accumulation": 1,
+        "learning_rates": {
+          "adapter": 0.0001,
+          "backbone": 1e-05,
+          "heads": 0.0001
+        },
+        "min_epochs": 12,
+        "model": "clip",
+        "moment_loss": {
+          "mae_weight": 0.5,
+          "type": "ce_physical_mae"
+        },
+        "moments": [
+          1,
+          2,
+          3
+        ],
+        "num_workers": 2,
+        "optimizer": {
+          "type": "adamw",
+          "weight_decay": 0.01
+        },
+        "output_root": "/rs/rs_grp_mljet/ml-jet-ext/training_output/T04/t04_07_loss_pilot",
+        "patience": 16,
+        "precision": "bf16",
+        "scheduler": {
+          "factor": 0.5,
+          "min_lr": 1e-08,
+          "mode": "min",
+          "monitor": "val_loss",
+          "patience": 4,
+          "type": "ReduceLROnPlateau"
+        },
+        "seed": 123,
+        "source_audit_report": "/wsu/home/gy/gy40/gy4065/ml-jet-ext/training_output/T04/audits/source_disjointness.FAILED.json",
+        "split_protocol": "aggregate_disjoint",
+        "strategy": "S4",
+        "training_protocol": "fixed_budget_v2",
+        "training_protocol_hash": "04880ca6faf6c14e530c4e6c849ab6f216f0dd54a57ee07783e78f4cf1c3ec02"
+      },
+      "config_sha256": "7e25a6fc89cddbca2fcdb9a00d8bc8de5c628afcc202ccefc0992e7b78d158c9",
+      "history_sha256": "bac1db3b4a23878b37dd78c7377f37522cc96d5c8a35c60ec7c8506b8314b247",
+      "manifest_sha256": "ab53fbc44454f3251e8cac28420b6a35b3a0cd3ed6f409f99df56b5ab29a1711",
+      "terminal_sha256": "4a1bae69f5d28e80f4732059ce283401c0b10e1c33f29ab131062ad6d3cde435"
+    },
+    "2026": {
+      "best_epoch": 71,
+      "best_sha256": "95d3fe73c2c2dcab10ea65398e4f73ee48d461eebd5386a9dad0dc0554221d06",
+      "config": {
+        "batch_size": 8,
+        "checkpoint": "openai/clip-vit-base-patch16",
+        "checkpoint_revision": "2b0c5c9c317211fae649651224fe64fb56a4cd1d",
+        "dataset_root": "/rs/rs_grp_mljet/ml-jet-ext/pTHat50-250_eCM5020_c0005_pT90-110_R0p4_agg500_m1-5_normalized",
+        "epochs": 80,
+        "fold": null,
+        "gpu_profile": "a100_mig_1g_10gb",
+        "gradient_accumulation": 1,
+        "learning_rates": {
+          "adapter": 0.0001,
+          "backbone": 1e-05,
+          "heads": 0.0001
+        },
+        "min_epochs": 12,
+        "model": "clip",
+        "moment_loss": {
+          "mae_weight": 0.5,
+          "type": "ce_physical_mae"
+        },
+        "moments": [
+          1,
+          2,
+          3
+        ],
+        "num_workers": 2,
+        "optimizer": {
+          "type": "adamw",
+          "weight_decay": 0.01
+        },
+        "output_root": "/rs/rs_grp_mljet/ml-jet-ext/training_output/T04/t04_07_loss_pilot",
+        "patience": 16,
+        "precision": "bf16",
+        "scheduler": {
+          "factor": 0.5,
+          "min_lr": 1e-08,
+          "mode": "min",
+          "monitor": "val_loss",
+          "patience": 4,
+          "type": "ReduceLROnPlateau"
+        },
+        "seed": 2026,
+        "source_audit_report": "/wsu/home/gy/gy40/gy4065/ml-jet-ext/training_output/T04/audits/source_disjointness.FAILED.json",
+        "split_protocol": "aggregate_disjoint",
+        "strategy": "S4",
+        "training_protocol": "fixed_budget_v2",
+        "training_protocol_hash": "04880ca6faf6c14e530c4e6c849ab6f216f0dd54a57ee07783e78f4cf1c3ec02"
+      },
+      "config_sha256": "c02f54961fbf7c62fe7848f7ec74b4b9db33949f0eaa17a9e3e448601c4c1213",
+      "history_sha256": "2baf014e7cc148cf4b9b6babb1caa1957b5026f177eba1b4554a3e1535ae9937",
+      "manifest_sha256": "e6707c6bbaf40efddbb9a155bc3d035fe0025147c0806bf9371376229ccceb2a",
+      "terminal_sha256": "1707d1962a5edf6c8236d7fe1c98903e28684ebc3cc56eb603386fb2dcf63b8f"
+    },
+    "42": {
+      "best_epoch": 75,
+      "best_sha256": "b48407863779c13f01377155339dd9cbc6b0048ced3d0a973f686c2baf6b2b14",
+      "config": {
+        "batch_size": 8,
+        "checkpoint": "openai/clip-vit-base-patch16",
+        "checkpoint_revision": "2b0c5c9c317211fae649651224fe64fb56a4cd1d",
+        "dataset_root": "/rs/rs_grp_mljet/ml-jet-ext/pTHat50-250_eCM5020_c0005_pT90-110_R0p4_agg500_m1-5_normalized",
+        "epochs": 80,
+        "fold": null,
+        "gpu_profile": "a100_mig_1g_10gb",
+        "gradient_accumulation": 1,
+        "learning_rates": {
+          "adapter": 0.0001,
+          "backbone": 1e-05,
+          "heads": 0.0001
+        },
+        "min_epochs": 12,
+        "model": "clip",
+        "moment_loss": {
+          "mae_weight": 0.5,
+          "type": "ce_physical_mae"
+        },
+        "moments": [
+          1,
+          2,
+          3
+        ],
+        "num_workers": 2,
+        "optimizer": {
+          "type": "adamw",
+          "weight_decay": 0.01
+        },
+        "output_root": "/rs/rs_grp_mljet/ml-jet-ext/training_output/T04/t04_07_loss_pilot",
+        "patience": 16,
+        "precision": "bf16",
+        "scheduler": {
+          "factor": 0.5,
+          "min_lr": 1e-08,
+          "mode": "min",
+          "monitor": "val_loss",
+          "patience": 4,
+          "type": "ReduceLROnPlateau"
+        },
+        "seed": 42,
+        "source_audit_report": "/wsu/home/gy/gy40/gy4065/ml-jet-ext/training_output/T04/audits/source_disjointness.FAILED.json",
+        "split_protocol": "aggregate_disjoint",
+        "strategy": "S4",
+        "training_protocol": "fixed_budget_v2",
+        "training_protocol_hash": "04880ca6faf6c14e530c4e6c849ab6f216f0dd54a57ee07783e78f4cf1c3ec02"
+      },
+      "config_sha256": "029900ddb0bd56ce17ebb581be27e4641c3bc88c3de722606a025936958d8881",
+      "history_sha256": "065b2fd1bc740f6f728aee65b60cd8bf911b3e2a1443a6cc1eda85783374ca60",
+      "manifest_sha256": "f61a4d16a08d9e6788200f189df34c65d2eb5db295512c08e8d38589090c615d",
+      "terminal_sha256": "d9381a05c57fefec58dc2872902c2a10e3ceee6bc92c6dd56d4beaf4db163496"
+    }
+  },
+  "restart_fraction": 0.25,
+  "restart_rates": {
+    "adapter": 2.5e-05,
+    "backbone": 2.5e-06,
+    "heads": 2.5e-05
+  },
+  "schema": 1,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "source_audit_sha256": "78a18dfbbae48e4d0628763445c0bea7235cb1d1bbe3ef7dedcbf185a00fa287",
+  "source_overlap": 103221,
+  "split_hashes": {
+    "train": "fce3ce4d3138d31f7f398b8eebe84d784aeb5e264a36e1a185974985871756cb",
+    "val": "b32725b5e4f3a8028cf1ac7082238d84356a304af0d9b044aec94a09ccf6df77"
+  }
+}
