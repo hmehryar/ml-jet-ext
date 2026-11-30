@@ -54,7 +54,23 @@ def prepare_tree(stage, final, report, plan, commit):
         shutil.copyfile(parent['history'],child/'history_prefix.csv')
         shutil.copyfile(parent['history'],child/'moment_epoch_metrics.csv')
         c.require(c.sha(child/'history_prefix.csv')==c.sha(child/'moment_epoch_metrics.csv')==parent['pins']['history_sha256'],'History copy mismatch')
-        shutil.copytree(Path(parent['run_directory'])/'source',child/'source')
+        # Copy verified source bytes without inheriting read-only filesystem
+        # metadata. Freeze the completed child snapshot after verification.
+        source_root = Path(parent['run_directory']) / 'source'
+        destination = child / 'source'
+        destination.mkdir()
+
+        for relative in sorted(parent['source_hashes']):
+            source_file = c.inside(source_root, relative)
+            target_file = c.inside(destination, relative)
+
+            target_file.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(source_file, target_file)
+
+            c.require(
+                c.sha(target_file) == parent['source_hashes'][relative],
+                f'Source file copy mismatch: {relative}'
+            )
         c.require(c.tree(child/'source')==parent['source_hashes'],'Source copy mismatch')
         c.dump(child/'source_manifest.json',parent['source_hashes'])
         c.dump(child/'continuation_policy.json',{'schema':1,'arm':arm,'parent_epoch':80,'milestones':plan['milestones'],'evaluation':['val'],'effective_workers':parent['effective_workers'],'restart_fraction':plan['restart_fraction'] if arm=='restart25' else None,'restart_rates':plan['restart_rates'] if arm=='restart25' else None,'restart_at_epoch':81 if arm=='restart25' else None,'scheduler_reset':arm=='restart25','restart_applied':False,'selection':'val_joint_accuracy','tie_break':'earliest','scheduler_restart_settings':{'mode':'min','monitor':'val_loss','factor':.5,'patience':4,'threshold':1e-4,'threshold_mode':'rel','min_lr':1e-8,'eps':1e-8,'cooldown':0} if arm=='restart25' else None})

@@ -130,3 +130,79 @@ def test_audit_rejects_tamper(synthetic,artifact):
     files={'terminal':'sessions/session-001/checkpoints/epoch_000080.pth','history':'moment_epoch_metrics.csv','source':'source/f0.py','config':'config.resolved.json','pointer':'latest_checkpoint.json'}
     (run/files[artifact]).write_text('{}')
     with pytest.raises(ValueError): a.audit()
+
+
+def test_prepare_readonly_source_snapshot(synthetic, monkeypatch):
+    plan, out, tmp = synthetic
+    report = a.audit()
+
+    original_modes = {}
+
+    for parent in report['parents'].values():
+        source = Path(parent['run_directory']) / 'source'
+
+        for file in source.rglob('*'):
+            if file.is_file():
+                file.chmod(0o444)
+                original_modes[file] = file.stat().st_mode
+
+        source.chmod(0o555)
+        original_modes[source] = source.stat().st_mode
+
+    before = c.tree(out)
+
+    def reject_metadata_copy(*args, **kwargs):
+        raise AssertionError(
+            'Metadata-preserving copy must not be used'
+        )
+
+    monkeypatch.setattr(
+        p.shutil,
+        'copytree',
+        reject_metadata_copy
+    )
+
+    monkeypatch.setattr(
+        p.shutil,
+        'copy2',
+        reject_metadata_copy
+    )
+
+    stage = tmp / 'readonly-stage'
+    stage.mkdir()
+
+    try:
+        p.prepare_tree(
+            stage,
+            tmp / 'readonly-final',
+            report,
+            plan,
+            'fixture-readonly-commit'
+        )
+
+        assert p.verify_prepared(stage)['children'] == 6
+        assert c.tree(out) == before
+
+        for file, mode in original_modes.items():
+            assert file.stat().st_mode == mode
+
+        for row in c.load(stage / '_registry/runs.json'):
+            child = stage / row['path']
+            source = child / 'source'
+            parent = report['parents'][str(row['seed'])]
+
+            assert c.tree(source) == parent['source_hashes']
+            assert source.stat().st_mode & 0o222 == 0
+
+            for file in source.rglob('*'):
+                assert file.stat().st_mode & 0o222 == 0
+
+    finally:
+        # Restore temporary fixture permissions for pytest cleanup.
+        # These are synthetic test files, never real T04 artifacts.
+        for parent in report['parents'].values():
+            source = Path(parent['run_directory']) / 'source'
+            source.chmod(0o755)
+
+            for file in source.rglob('*'):
+                file.chmod(0o755 if file.is_dir() else 0o644)
