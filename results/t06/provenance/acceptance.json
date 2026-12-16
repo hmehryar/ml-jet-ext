@@ -1,0 +1,35 @@
+{
+  "base_commit": "e49030394beb1687209510b3aa1b87c3bfda148f",
+  "held_out_accessed": false,
+  "hpc_regression_tests": {
+    "failed": 0,
+    "passed": 37,
+    "scope": "synthetic T06 regression suite"
+  },
+  "legacy_dataset": {
+    "configurations": 12,
+    "train": 3840,
+    "train_per_configuration": 320,
+    "val": 480,
+    "val_per_configuration": 40
+  },
+  "original_manifest_sha256": {
+    "train": "fce3ce4d3138d31f7f398b8eebe84d784aeb5e264a36e1a185974985871756cb",
+    "val": "b32725b5e4f3a8028cf1ac7082238d84356a304af0d9b044aec94a09ccf6df77"
+  },
+  "production_training_performed": false,
+  "protocol": "T06-PROTOCOL-v1.0",
+  "protocol_sha256": "c3e04264c3fb6af222c457b1bcd937c9c95452f2b80290fbb77bf64a4acb4207",
+  "publication_verification": {
+    "checksum_manifest_unchanged": true,
+    "idempotency": "ALREADY_IDENTICAL",
+    "independently_reconstructed": true,
+    "published_artifacts_verified": 7
+  },
+  "restricted_inference_performed": false,
+  "rs_checksum_manifest_sha256": "9f8d2f797a4e6d218f6c7fa4c5a10cc262888e00f47a819384563662b9ef8e66",
+  "rs_output": "/rs/rs_grp_mljet/ml-jet-ext/training_output/T06/t06_01_protocol",
+  "status": "PASS",
+  "task": "T06-01",
+  "tensor_contents_checked": false
+}

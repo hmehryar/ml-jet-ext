@@ -1,0 +1,93 @@
+{
+  "base_commit": "e49030394beb1687209510b3aa1b87c3bfda148f",
+  "checkpoint_deserialization": false,
+  "dataset": {
+    "aggregate_id_overlap": 0,
+    "complete_source_group_overlap": 0,
+    "overlap": {
+      "shared_unique": 8581,
+      "train_unique": 1883458,
+      "val_affected_aggregates": 240,
+      "val_shared_source_occurrences": 8615,
+      "val_total_source_occurrences": 240000,
+      "val_unique": 239522
+    },
+    "overlap_scope": "within_configuration_summed_not_global",
+    "splits": {
+      "train": {
+        "aggregate_bytes": 20608,
+        "filtered_sha256": "8b3be11d87cf4bec3dfbac34ccaf72dbebeb785643e82ac352bb1acc0734098b",
+        "full": 11200,
+        "legacy": 3840,
+        "per_configuration": 320
+      },
+      "val": {
+        "aggregate_bytes": 20608,
+        "filtered_sha256": "a87a7b39d7978def8a419977171b2704138f0314ee2d692e4e094f4441e8b8b5",
+        "full": 1400,
+        "legacy": 480,
+        "per_configuration": 40
+      }
+    },
+    "status": "PASS",
+    "tensor_contents_checked": false
+  },
+  "held_out_accessed": false,
+  "historical": {
+    "123": {
+      "best_epoch": 52,
+      "best_sha256": "051f545b064988144283b4d2e66125427fa4aaa8517ff4c0e3fdea035e98ed05",
+      "config_sha256": "7e25a6fc89cddbca2fcdb9a00d8bc8de5c628afcc202ccefc0992e7b78d158c9",
+      "git_source_files": 48,
+      "history_sha256": "bac1db3b4a23878b37dd78c7377f37522cc96d5c8a35c60ec7c8506b8314b247",
+      "legacy_identity_count": 480,
+      "manifest_sha256": "ab53fbc44454f3251e8cac28420b6a35b3a0cd3ed6f409f99df56b5ab29a1711",
+      "prediction_sha256": "bfaa68a3779517f43b2c50cebfc292181715b5a228429b7d9d7e3f0aadd6b6b8",
+      "receipt_sha256": "cc982be580b7c259cc582ee904afbef565f12b46577ecf2f50aae965c253af46",
+      "run_id": "t04-07-clip-s4-e3-seed123-ce-physical-mae-lambda0p5-prod-v1",
+      "source_files": 52,
+      "terminal_sha256": "4a1bae69f5d28e80f4732059ce283401c0b10e1c33f29ab131062ad6d3cde435",
+      "validation_identity_count": 1400
+    },
+    "2026": {
+      "best_epoch": 71,
+      "best_sha256": "95d3fe73c2c2dcab10ea65398e4f73ee48d461eebd5386a9dad0dc0554221d06",
+      "config_sha256": "c02f54961fbf7c62fe7848f7ec74b4b9db33949f0eaa17a9e3e448601c4c1213",
+      "git_source_files": 48,
+      "history_sha256": "2baf014e7cc148cf4b9b6babb1caa1957b5026f177eba1b4554a3e1535ae9937",
+      "legacy_identity_count": 480,
+      "manifest_sha256": "e6707c6bbaf40efddbb9a155bc3d035fe0025147c0806bf9371376229ccceb2a",
+      "prediction_sha256": "535188f555899385f80c535c10ad57be6e56c9a0249c3a796a78aa865e02b9b6",
+      "receipt_sha256": "179c0139d80700ad624adfefdca15dd188ae42a6797ae37208a2a04e2070148d",
+      "run_id": "t04-07-clip-s4-e3-seed2026-ce-physical-mae-lambda0p5-prod-v1",
+      "source_files": 52,
+      "terminal_sha256": "1707d1962a5edf6c8236d7fe1c98903e28684ebc3cc56eb603386fb2dcf63b8f",
+      "validation_identity_count": 1400
+    },
+    "42": {
+      "best_epoch": 75,
+      "best_sha256": "b48407863779c13f01377155339dd9cbc6b0048ced3d0a973f686c2baf6b2b14",
+      "config_sha256": "029900ddb0bd56ce17ebb581be27e4641c3bc88c3de722606a025936958d8881",
+      "git_source_files": 48,
+      "history_sha256": "065b2fd1bc740f6f728aee65b60cd8bf911b3e2a1443a6cc1eda85783374ca60",
+      "legacy_identity_count": 480,
+      "manifest_sha256": "f61a4d16a08d9e6788200f189df34c65d2eb5db295512c08e8d38589090c615d",
+      "prediction_sha256": "8d08c2f50ebdc42f0a6693363498afeacdb9154840cac1e4cb0d50c1cf51a3c5",
+      "receipt_sha256": "8634f8dba7c65fb806ace5e3da57dbbc85d59ba6e116b7f962579b6e1f0f564a",
+      "run_id": "t04-07-clip-s4-e3-seed42-ce-physical-mae-lambda0p5-prod-v1",
+      "source_files": 52,
+      "terminal_sha256": "d9381a05c57fefec58dc2872902c2a10e3ceee6bc92c6dd56d4beaf4db163496",
+      "validation_identity_count": 1400
+    }
+  },
+  "historical_commit": "70d2a7b3c239adad334251b27cf1d4b04e51e3dd",
+  "original_split_sha256": {
+    "train": "fce3ce4d3138d31f7f398b8eebe84d784aeb5e264a36e1a185974985871756cb",
+    "val": "b32725b5e4f3a8028cf1ac7082238d84356a304af0d9b044aec94a09ccf6df77"
+  },
+  "production_training_performed": false,
+  "protocol_sha256": "c3e04264c3fb6af222c457b1bcd937c9c95452f2b80290fbb77bf64a4acb4207",
+  "restricted_inference_performed": false,
+  "scope": "train_val_metadata_and_historical_artifact_bytes",
+  "status": "PASS"
+}
